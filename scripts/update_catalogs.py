@@ -41,7 +41,6 @@ VERSIONED_FILENAMES = {
     "iztwins2": "IZtwiNS2-{version}.nro",
     "izps2": "izps2-launcher-{version}.iza",
     "jksv-ns2": "JKSV-NS2-{version}.nro",
-    "ounsu": "ounsu-{version}.zip",
     "sdbench": "sdbench-nx2-{version}.zip",
     "scummvm": "scummvm-s2-{version}-default-engines.zip",
     "uzdoom-nx2": "UZDoom-NX2-{version}.zip",

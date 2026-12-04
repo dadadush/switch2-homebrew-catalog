@@ -276,11 +276,6 @@ app	melonds-nx2	nro	1.0-beta	melonDS-NX2	Clutch0011 / melonDS contributors	Emula
 repository	https://github.com/Clutch0011/melonDS-NX2
 file	20903462	15dec1c3d0e760b8ac0d7b4b883c7987e78a85465dedaf821ccaa7c99402b81d	launcher.nro
 github	https://github.com/Clutch0011/melonDS-NX2/releases/download/v1.0-beta/melonDS-NX2.nro
-app	ounsu	nro-zip	2026.1117.0	ounsu!	NoelleTGS	Games	Experimental osu! lazer port for Switch 2. Beatmaps and settings are stored in /switch/ounsu/osu/.
-repository	https://github.com/NoelleTGS/ounsu
-file	177836945	3fae5befe494f20b3049a3cda2afee555b87438346d50c3aff79a42f2132a94d	launcher.nro
-zip	186145460	f8ee9fdbb015dd516141382b25f6dd3a2d82c26119f6a92f2156b55eec169f8d	switch/ounsu/ounsu.nro
-github	https://github.com/NoelleTGS/ounsu/releases/download/2026.1117.0/ounsu-2026.1117.0.zip
 app	devilutionx	nro	Switch-2-port	DevilutionX	Cerebral-Context / DevilutionX contributors	Games	Switch 2 port of the DevilutionX engine. Requires kaiHEN and game data from your own Diablo installation. Put DIABDAT.MPQ next to the installed NRO.
 repository	https://github.com/Cerebral-Context/DevilutionX
 file	33746527	a359e948c6940bec70bc6b619bedf5e676717093aaa07dee5af64adf24f397ff	launcher.nro
@@ -307,11 +302,6 @@ repository	https://github.com/misshexa66/SRB2-Ounce
 file	24565747	bbcd44c86fa91d7844bb415d2b2353e724f0e9736964fbc6fecf0fae8ff028ec	launcher.nro
 zip	181136482	019885900eb5429f29c6607df1b52dc5885e6fe064a4563079bef0c763977982	switch/srb2-ounce/srb2-ounce.nro
 github	https://github.com/misshexa66/SRB2-Ounce/releases/download/v2.2.15/SRB2-v2215-Ounce.zip
-app	smw	nro-zip	2.0.0-oz5	Super Mario War	HunterMario	Games	Multiplayer platform battle game. Includes game data, maps and music.
-repository	https://github.com/HunterMario/supermariowar-oz
-file	21280825	be4c31caa3d4e48962302ac48157991e1d513750d1df658890f0fb4909b562fe	launcher.nro
-zip	44744391	baac1fb1c7df8ee4518007501c1431d677925bb5fe491236d77f11ef17f679c9	switch/smw.nro
-github	https://github.com/HunterMario/supermariowar-oz/releases/download/2.0.0-oz5/supermariowar-oz.zip
 app	uzdoom-nx2	nro-zip	0.1.4	UZDoom NX2	DidierSardine	Games	Experimental Doom source port with a profile and mod launcher. Includes Freedoom Phase 1 and Phase 2.
 repository	https://github.com/DidierSardine/UZDoom-NX2
 file	35959386	abdfa158ef98772b877be05c87800894bf520e4e6aa7780b9057adf52c16247a	launcher.nro
