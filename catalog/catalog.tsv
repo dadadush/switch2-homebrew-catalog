@@ -58,10 +58,10 @@ app	cheeky-nands	nro	0.2	Cheeky NANDs	s8n	Tools	Back up storage partitions from 
 repository	https://github.com/s8n/cheeky-nands
 file	465093	2678c16289142725fbe35cb6420227fca56d9917a1d819ab93e22927b5ae9587	launcher.nro
 github	https://github.com/s8n/cheeky-nands/releases/download/v0.2/cheeky-nands-switch2.nro
-app	n-launcher	nro	0.0.33	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
+app	n-launcher	nro	0.0.35	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
 repository	https://github.com/davidkalil10/n-launcher
-file	20505799	81012822bc74b30c59a8bee8f7a72a59b02094f5547b39e119939543fa894961	launcher.nro
-github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.33/n-launcher.nro
+file	20518087	65d8f56f7346e3fec4ce5756027aa17d635b8e4688788a2ac7a9b7718e60da43	launcher.nro
+github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.35/n-launcher.nro
 app	nx-torrent-player	nro	0.6.0	NX Torrent Player	shodowlo	Media	Native media player for Switch 2 with Stremio-style streaming features. This entry uses the dedicated NX2 binary; an internet connection and upstream setup may be required.
 repository	https://github.com/shodowlo/NX-torrent-player
 file	43724259	88ebc6e64373d5017d2f29ae04b44caca1dd8fbebe0fb7c0b806769735c9456c	launcher.nro
@@ -70,10 +70,10 @@ app	kaidump	nro	1.1.1	KaiDump	BlafKing	Tools	Export your installed games, update
 repository	https://github.com/BlafKing/KaiDump
 file	19840553	262a9d38cf2ac8ffc7e4ac79058685c9875fc46223d3a87e31ca4fba832036b0	launcher.nro
 github	https://github.com/BlafKing/KaiDump/releases/download/1.1.1/KaiDump.nro
-app	brewstore	nro	1.4.0	Brewstore	HerXayah	Tools	Homebrew catalog and downloader for Switch 2. Requires the upstream hbmenu/brewloader setup. This download installs brewstore.nro only; follow the repository instructions for the remaining setup.
+app	brewstore	nro	1.4.1	Brewstore	HerXayah	Tools	Homebrew catalog and downloader for Switch 2. Requires the upstream hbmenu/brewloader setup. This download installs brewstore.nro only; follow the repository instructions for the remaining setup.
 repository	https://github.com/HerXayah/brewstore
-file	1004582	8a76c768d0ddb31cfbbf087a9034581d3cf83d2698bb0bb7cc49428905075dcd	launcher.nro
-github	https://github.com/HerXayah/brewstore/releases/download/1.4.0/brewstore.nro
+file	1020966	d9ad323740e1fb9132cdc2a94af92a0adc4f3cbca4cddd7ebe7aa1599772fbb2	launcher.nro
+github	https://github.com/HerXayah/brewstore/releases/download/1.4.1/brewstore.nro
 app	sw2transfer	nro	2.0.2	SW2Transfer	Rodpad	Tools	Multi-connection file transfer and file management server for Switch 2. Use the upstream sw2xfer.py client on your PC; see the repository for setup.
 repository	https://github.com/Rodpad/SW2Transfer
 file	21380645	7738e3263b0396a182c9088d0ff4531702019d3c887d81a5e245b39c323e3854	launcher.nro
@@ -98,14 +98,14 @@ app	kaizhar	nro	2126.2-kaizhar3	Kaizhar	wowilookgood / Azahar team	Emulators	Uno
 repository	https://github.com/wowilookgood/kaizhar
 file	34447882	33ced15bae8b53cfbaaacca011175b3c41863dd8185b12dbab896e6e967cbb31	launcher.nro
 github	https://github.com/wowilookgood/kaizhar/releases/download/2126.2-kaizhar3/kaizhar.nro
-app	akira	nro	1.0.5	Akira	Chiaki-ng contributors	Media	Stream from your own PlayStation over Remote Play.
-repository	https://github.com/chiaki-ng/akira-ounce
-file	23195068	3f7f27ffc6e86bda0fb11e8579710f1bbf016e8198681904d832794778a7625c	launcher.nro
-github	https://github.com/chiaki-ng/akira-ounce/releases/download/v1.0.5/akira.nro
 app	checkpoint	nro	5.3.0-switch2-3	Checkpoint	FlagBrew / wowilookgood	Tools	Back up and restore game saves from a console interface.
 repository	https://github.com/wowilookgood/Checkpoint
 file	21403221	29ce2ebe25d5c2e2abfff034c35ea1d3b89cfd49c9e955face32e4945b51633b	launcher.nro
 github	https://github.com/wowilookgood/Checkpoint/releases/download/v5.3.0-switch2-3/Checkpoint-hen.nro
+app	akira	nro	1.0.5	Akira	Chiaki-ng contributors	Media	Stream from your own PlayStation over Remote Play.
+repository	https://github.com/chiaki-ng/akira-ounce
+file	23195068	3f7f27ffc6e86bda0fb11e8579710f1bbf016e8198681904d832794778a7625c	launcher.nro
+github	https://github.com/chiaki-ng/akira-ounce/releases/download/v1.0.5/akira.nro
 app	jksv-ns2	nro	1.0.2	JKSV-NS2	Aster145 / J-D-K (JK)	Tools	Save manager port for Switch 2 under kaiHEN. Back up and restore saves; backups are stored in /JKSV/. Close games before restoring. The interface defaults to Simplified Chinese; English and Japanese are available in Settings after restarting.
 repository	https://github.com/Aster145/JKSV-NS2
 file	20666727	0ecc78915df63cefba0229102e7b378d1fefcbcfe424345125e2998553ca317c	launcher.nro
@@ -142,6 +142,10 @@ app	dekopon	nro	0.9.1	Dekopon for Switch 2	Olmectron / Dekopon contributors	Emul
 repository	https://github.com/Olmectron/dekopon
 file	32831532	7828ce82d466ade272260f1351dd7a9f82e64e9e51f409782280e73c413ced9c	launcher.nro
 github	https://github.com/Olmectron/dekopon/releases/download/v0.9.1/dekopon.nro
+app	nhse	nro	4.2.0	NHSE	sh00kapic / NHSE contributors	Tools	Animal Crossing: New Horizons save editor for Switch 2. Close the game before editing; saves are backed up when opened and written when you confirm Save. Includes console and SD save editing; some desktop features are unavailable.
+repository	https://github.com/sh00kapic/nhse
+file	9690681	06325e61cf5753e972f8126dbaaaaff10c1db0f1ffcf37d9d8b6fa3213320b1d	launcher.nro
+github	https://github.com/sh00kapic/nhse/releases/download/v4.2.0/nhse.nro
 app	sshd	nro	1.0.0	sshd for Switch 2	shubshub	Tools	SSH and SFTP server for Switch 2 under kaiHEN. Uses public-key authentication. Add your public key to authorized_keys in /switch/sshd/ before connecting.
 repository	https://github.com/shubshub/sshd-switch2
 file	788677	68f79a261dfdb3f1c1c0306f1a1b8b2e304596273ad7a9376aee3b55ee984677	launcher.nro
@@ -154,10 +158,6 @@ app	ouncecord	nro	0.2-beta	OunceCord	nyathea	Media	Experimental third-party Disc
 repository	https://github.com/nyathea/OunceCord
 file	29577330	e1250043b893e22549cd069ab9e4c082f62baab9a9d3e93005e30864c0c94043	launcher.nro
 github	https://github.com/nyathea/OunceCord/releases/download/v0.2-beta/OunceCord.nro
-app	nhse	nro	4.2.0	NHSE	sh00kapic / NHSE contributors	Tools	Animal Crossing: New Horizons save editor for Switch 2. Close the game before editing; saves are backed up when opened and written when you confirm Save. Includes console and SD save editing; some desktop features are unavailable.
-repository	https://github.com/sh00kapic/nhse
-file	9690681	06325e61cf5753e972f8126dbaaaaff10c1db0f1ffcf37d9d8b6fa3213320b1d	launcher.nro
-github	https://github.com/sh00kapic/nhse/releases/download/v4.2.0/nhse.nro
 app	90dns-tester	nro	1.0.5-Ounce	90DNS Tester	souldbminerr / 90DNS Tester contributors	Tools	Run DNS checks on Switch 2 to inspect Nintendo domain blocking. Displays test results; it does not change your console network settings.
 repository	https://github.com/souldbminerr/90DNS-Tester
 file	444366	a33cd6925822b5b890a1a7366ad2e433dd49e240508cd82f8f726465fad83316	launcher.nro
