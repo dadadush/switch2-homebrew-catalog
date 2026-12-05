@@ -75,10 +75,10 @@ app	cheeky-nands	nro	0.2	Cheeky NANDs	s8n	Tools	Back up storage partitions from 
 repository	https://github.com/s8n/cheeky-nands
 file	465093	2678c16289142725fbe35cb6420227fca56d9917a1d819ab93e22927b5ae9587	launcher.nro
 github	https://github.com/s8n/cheeky-nands/releases/download/v0.2/cheeky-nands-switch2.nro
-app	n-launcher	nro	0.0.31	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
+app	n-launcher	nro	0.0.33	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
 repository	https://github.com/davidkalil10/n-launcher
-file	20436167	a1b7743ac045c75ad4cbdb6482dd2a4e74c76b603d0ee0f30ea591f920de84fc	launcher.nro
-github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.31/n-launcher.nro
+file	20505799	81012822bc74b30c59a8bee8f7a72a59b02094f5547b39e119939543fa894961	launcher.nro
+github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.33/n-launcher.nro
 app	nx-torrent-player	nro	0.6.0	NX Torrent Player	shodowlo	Media	Native media player for Switch 2 with Stremio-style streaming features. This entry uses the dedicated NX2 binary; an internet connection and upstream setup may be required.
 repository	https://github.com/shodowlo/NX-torrent-player
 file	43724259	88ebc6e64373d5017d2f29ae04b44caca1dd8fbebe0fb7c0b806769735c9456c	launcher.nro
@@ -123,15 +123,15 @@ app	akira	nro	1.0.5	Akira	Chiaki-ng contributors	Media	Stream from your own Play
 repository	https://github.com/chiaki-ng/akira-ounce
 file	23195068	3f7f27ffc6e86bda0fb11e8579710f1bbf016e8198681904d832794778a7625c	launcher.nro
 github	https://github.com/chiaki-ng/akira-ounce/releases/download/v1.0.5/akira.nro
+app	checkpoint	nro	5.3.0-switch2-3	Checkpoint	FlagBrew / wowilookgood	Tools	Back up and restore game saves from a console interface.
+repository	https://github.com/wowilookgood/Checkpoint
+file	21403221	29ce2ebe25d5c2e2abfff034c35ea1d3b89cfd49c9e955face32e4945b51633b	launcher.nro
+github	https://github.com/wowilookgood/Checkpoint/releases/download/v5.3.0-switch2-3/Checkpoint-hen.nro
 app	reset-launch-version	nro-zip	2026.11.21.212918	Reset Launch Version	cainan-c	Tools	View the recorded launch version of installed titles and reset it for a selected title.
 repository	https://github.com/cainan-c/reset-launch-version
 file	1904323	e7daac825161b6a17fe1b4d1a489e7a1580a239051db2658ee84ba931aae62f3	launcher.nro
 zip	961135	da6a82226f22375a7589b5d356f81a03d2d0d1c58926c4b87bb9e62974cecdf6	switch/reset-launch-version.nro
 github	https://github.com/cainan-c/reset-launch-version/releases/download/latest/dist.zip
-app	checkpoint	nro	5.3.0-switch2-3	Checkpoint	FlagBrew / wowilookgood	Tools	Back up and restore game saves from a console interface.
-repository	https://github.com/wowilookgood/Checkpoint
-file	21403221	29ce2ebe25d5c2e2abfff034c35ea1d3b89cfd49c9e955face32e4945b51633b	launcher.nro
-github	https://github.com/wowilookgood/Checkpoint/releases/download/v5.3.0-switch2-3/Checkpoint-hen.nro
 app	ouncemtp	nro	1.0.0	OunceMTP	venustrikes	Tools	USB MTP file transfer between a PC and the Switch 2 SD card. Connect a USB data cable and use an MTP-capable file manager on the PC. No network connection is required.
 repository	https://github.com/venustrikes/ouncemtp
 file	485320	7b4ffab4396f6d94f9832f8301ccf3dff5fdf20ae3f8c0ff6e91a04a58acab17	launcher.nro
