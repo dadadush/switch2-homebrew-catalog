@@ -61,10 +61,10 @@ app	cheeky-nands	nro	0.2	Cheeky NANDs	s8n	Tools	Back up storage partitions from 
 repository	https://github.com/s8n/cheeky-nands
 file	465093	2678c16289142725fbe35cb6420227fca56d9917a1d819ab93e22927b5ae9587	launcher.nro
 github	https://github.com/s8n/cheeky-nands/releases/download/v0.2/cheeky-nands-switch2.nro
-app	n-launcher	nro	0.0.36	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
+app	n-launcher	nro	0.0.38	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
 repository	https://github.com/davidkalil10/n-launcher
-file	20518087	7fa8361bf1104601383820ecb48d4ea73217c1b5cba9e0bfaa97e0026a99e988	launcher.nro
-github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.36/n-launcher.nro
+file	20522183	1257eb25542e7f8794e71ea61d4509fde430639571625be1a800fe91189fffdb	launcher.nro
+github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.38/n-launcher.nro
 app	nx-torrent-player	nro	0.6.0	NX Torrent Player	shodowlo	Media	Native media player for Switch 2 with Stremio-style streaming features. This entry uses the dedicated NX2 binary; an internet connection and upstream setup may be required.
 repository	https://github.com/shodowlo/NX-torrent-player
 file	43724259	88ebc6e64373d5017d2f29ae04b44caca1dd8fbebe0fb7c0b806769735c9456c	launcher.nro
