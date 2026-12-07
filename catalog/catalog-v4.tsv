@@ -99,6 +99,10 @@ app	sw2transfer	nro	2.0.2	SW2Transfer	Rodpad	Tools	Multi-connection file transfe
 repository	https://github.com/Rodpad/SW2Transfer
 file	21380645	7738e3263b0396a182c9088d0ff4531702019d3c887d81a5e245b39c323e3854	launcher.nro
 github	https://github.com/Rodpad/SW2Transfer/releases/download/v2.0.2/sw2transfer.nro
+app	ouncemtp	nro	1.0.0	OunceMTP	venustrikes	Tools	USB MTP file transfer between a PC and the Switch 2 SD card. Connect a USB data cable and use an MTP-capable file manager on the PC. No network connection is required.
+repository	https://github.com/venustrikes/ouncemtp
+file	485320	7b4ffab4396f6d94f9832f8301ccf3dff5fdf20ae3f8c0ff6e91a04a58acab17	launcher.nro
+github	https://github.com/venustrikes/ouncemtp/releases/download/v1.0.0/ouncemtp.nro
 app	ppsspp-xitrix	nro	0.1.0	PPSSPP (XITRIX GameShare)	XITRIX / PPSSPP contributors	Emulators	Separate PPSSPP port for Switch 2 under kaiHEN. Includes experimental GameShare for local multiplayer with a second, unmodified Switch. Supply your own PSP games; see upstream for supported GameShare setup. This is distinct from davidkalil10's fork.
 repository	https://github.com/XITRIX/ppsspp-nx2
 file	66816508	9351dbb8cc4950c204d8ddf9d962fdaab05e6ed28e2ace754d3a25d79afdaff3	launcher.nro
@@ -136,10 +140,6 @@ app	jksv-ns2	nro	1.0.2	JKSV-NS2	Aster145 / J-D-K (JK)	Tools	Save manager port fo
 repository	https://github.com/Aster145/JKSV-NS2
 file	20666727	0ecc78915df63cefba0229102e7b378d1fefcbcfe424345125e2998553ca317c	launcher.nro
 github	https://github.com/Aster145/JKSV-NS2/releases/download/v1.0.2/JKSV-NS2-1.0.2.nro
-app	ouncemtp	nro	1.0.0	OunceMTP	venustrikes	Tools	USB MTP file transfer between a PC and the Switch 2 SD card. Connect a USB data cable and use an MTP-capable file manager on the PC. No network connection is required.
-repository	https://github.com/venustrikes/ouncemtp
-file	485320	7b4ffab4396f6d94f9832f8301ccf3dff5fdf20ae3f8c0ff6e91a04a58acab17	launcher.nro
-github	https://github.com/venustrikes/ouncemtp/releases/download/v1.0.0/ouncemtp.nro
 app	sw2ps2	nro	1.8.1	SW2PS2	Rodpad / OunceSX2 contributors	Emulators	Early PlayStation 2 emulator for Switch 2 under kaiHEN, based on OunceSX2. Supply your own BIOS in /bios/ps2 and game dumps in /roms/ps2, or configure other folders. Includes per-game settings, save states and experimental Multitap support.
 repository	https://github.com/Rodpad/SW2PS2
 file	54998045	b6852203a8e36000e33dfdf9f2b92d72f7ffdc44886e39b4caadd8f9a0a225f7	launcher.nro
