@@ -71,10 +71,10 @@ app	game-vault	nro	0.4.5	Game Vault	flex36ty / Game Vault contributors	Tools	Gam
 repository	https://github.com/flex36ty/switch2-gamevault
 file	2289863	d52106c5881a298ad72c2a8e5b62d7a0259204d19d3a8ddcaceedb58c66f2f43	launcher.nro
 github	https://github.com/flex36ty/switch2-gamevault/releases/download/v0.4.5/game-vault-v045.nro
-app	n-launcher	nro	0.0.39	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
+app	n-launcher	nro	0.0.43	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
 repository	https://github.com/davidkalil10/n-launcher
-file	20522183	8406029871e80b904a856f7cdc6aba3ee15320de4daaf417aff7691cb2ac4052	launcher.nro
-github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.39/n-launcher.nro
+file	20530375	1fc5f9525b08d829023c395ed19dea20612a45bd9c3c3661dd3f0728a286158b	launcher.nro
+github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.43/n-launcher.nro
 app	cheeky-nands	nro	0.2	Cheeky NANDs	s8n	Tools	Back up storage partitions from your Switch 2. Check the upstream guide for storage requirements and supported backup destinations.
 repository	https://github.com/s8n/cheeky-nands
 file	465093	2678c16289142725fbe35cb6420227fca56d9917a1d819ab93e22927b5ae9587	launcher.nro
@@ -87,10 +87,10 @@ app	kaidump	nro	1.1.1	KaiDump	BlafKing	Tools	Export your installed games, update
 repository	https://github.com/BlafKing/KaiDump
 file	19840553	262a9d38cf2ac8ffc7e4ac79058685c9875fc46223d3a87e31ca4fba832036b0	launcher.nro
 github	https://github.com/BlafKing/KaiDump/releases/download/1.1.1/KaiDump.nro
-app	brewstore	nro	1.4.1	Brewstore	HerXayah	Tools	Homebrew catalog and downloader for Switch 2. Requires the upstream hbmenu/brewloader setup. This download installs brewstore.nro only; follow the repository instructions for the remaining setup.
+app	brewstore	nro	1.5.0	Brewstore	HerXayah	Tools	Homebrew catalog and downloader for Switch 2. Requires the upstream hbmenu/brewloader setup. This download installs brewstore.nro only; follow the repository instructions for the remaining setup.
 repository	https://github.com/HerXayah/brewstore
-file	1020966	d9ad323740e1fb9132cdc2a94af92a0adc4f3cbca4cddd7ebe7aa1599772fbb2	launcher.nro
-github	https://github.com/HerXayah/brewstore/releases/download/1.4.1/brewstore.nro
+file	1037350	4d5806db8f052c04b5bd7af5af497aceaaf0450b3e642522f3c16c9fc550cb5c	launcher.nro
+github	https://github.com/HerXayah/brewstore/releases/download/1.5.0/brewstore.nro
 app	cemu-nx2	nro	1.4.1	Cemu-NX2 (TheAJLive)	TheAJLive / Cemu team	Emulators	Wii U emulator for Switch 2. This is TheAJLive's fork. The NaGaa95 build is listed separately as Cemu (NaGaa95).
 repository	https://github.com/TheAJLive/Cemu-NX2
 file	89892006	2e3faff528d0928bf48c5bd48743d62c31e58a45dd4d5b8fe080804a2c81643d	launcher.nro
@@ -115,6 +115,10 @@ app	super-moonlight-nx2	nro	1.0.0	Super Moonlight NX2	davidkalil10 / Azkali	Medi
 repository	https://github.com/davidkalil10/super-moonlight-nx2
 file	13822737	732efef01dae852adfffe2dfee9f027deaa38f2a3167501b1ca53654aef98328	launcher.nro
 github	https://github.com/davidkalil10/super-moonlight-nx2/releases/download/v1.0.0/super-moonlight-nx2.nro
+app	akira	nro	1.0.5	Akira	Chiaki-ng contributors	Media	Stream from your own PlayStation over Remote Play.
+repository	https://github.com/chiaki-ng/akira-ounce
+file	23195068	3f7f27ffc6e86bda0fb11e8579710f1bbf016e8198681904d832794778a7625c	launcher.nro
+github	https://github.com/chiaki-ng/akira-ounce/releases/download/v1.0.5/akira.nro
 app	eden	nro	0.7.0	Eden (Switch 2 PoC)	Olmectron / Eden contributors	Emulators	Experimental Switch 1 emulator running on Switch 2 under kaiHEN. Supply your own games and keys in /switch/eden/.local/share/eden/keys/. Expect crashes, stutter and missing graphics; one player, no touch or guest networking. No games, keys or firmware are included.
 repository	https://github.com/Olmectron/eden-switch2-poc
 file	42547397	6e690fcf5f6942bf52bbf1d455d344f3c8fd42309dcda9cc11f71bfcc691877c	launcher.nro
@@ -128,10 +132,6 @@ repository	https://github.com/cainan-c/reset-launch-version
 file	1904323	e7daac825161b6a17fe1b4d1a489e7a1580a239051db2658ee84ba931aae62f3	launcher.nro
 zip	961135	da6a82226f22375a7589b5d356f81a03d2d0d1c58926c4b87bb9e62974cecdf6	switch/reset-launch-version.nro
 github	https://github.com/cainan-c/reset-launch-version/releases/download/latest/dist.zip
-app	akira	nro	1.0.5	Akira	Chiaki-ng contributors	Media	Stream from your own PlayStation over Remote Play.
-repository	https://github.com/chiaki-ng/akira-ounce
-file	23195068	3f7f27ffc6e86bda0fb11e8579710f1bbf016e8198681904d832794778a7625c	launcher.nro
-github	https://github.com/chiaki-ng/akira-ounce/releases/download/v1.0.5/akira.nro
 app	checkpoint	nro	5.3.0-switch2-3	Checkpoint	FlagBrew / wowilookgood	Tools	Back up and restore game saves from a console interface.
 repository	https://github.com/wowilookgood/Checkpoint
 file	21403221	29ce2ebe25d5c2e2abfff034c35ea1d3b89cfd49c9e955face32e4945b51633b	launcher.nro
@@ -140,10 +140,10 @@ app	jksv-ns2	nro	1.0.2	JKSV-NS2	Aster145 / J-D-K (JK)	Tools	Save manager port fo
 repository	https://github.com/Aster145/JKSV-NS2
 file	20666727	0ecc78915df63cefba0229102e7b378d1fefcbcfe424345125e2998553ca317c	launcher.nro
 github	https://github.com/Aster145/JKSV-NS2/releases/download/v1.0.2/JKSV-NS2-1.0.2.nro
-app	kaitube	nro	1.0.0	KaiTube	Sank-kab	Media	Experimental native YouTube client for Switch 2.
+app	kaitube	nro	1.1.0	KaiTube	Sank-kab	Media	Experimental native YouTube client for Switch 2.
 repository	https://github.com/Sank-kab/KaiTube
-file	45817702	ff9728acb7a95ff6c993233ff8dfd96b479ae034c9f3ca4b80bac548ab6ff2fa	launcher.nro
-github	https://github.com/Sank-kab/KaiTube/releases/download/v1.0.0/KaiTube-1.0.0.nro
+file	46332206	8aa45ff83e31f891db2d9132a959fb053fe99e79c785c37579eeede8e74057aa	launcher.nro
+github	https://github.com/Sank-kab/KaiTube/releases/download/v1.1.0/KaiTube-1.1.0.nro
 app	sw2ps2	nro	1.8.1	SW2PS2	Rodpad / OunceSX2 contributors	Emulators	Early PlayStation 2 emulator for Switch 2 under kaiHEN, based on OunceSX2. Supply your own BIOS in /bios/ps2 and game dumps in /roms/ps2, or configure other folders. Includes per-game settings, save states and experimental Multitap support.
 repository	https://github.com/Rodpad/SW2PS2
 file	54998045	b6852203a8e36000e33dfdf9f2b92d72f7ffdc44886e39b4caadd8f9a0a225f7	launcher.nro
