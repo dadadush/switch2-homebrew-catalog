@@ -45,10 +45,10 @@ app	dolphin	nro	1.2.3	Dolphin	NaGaa95 / Dolphin team	Emulators	GameCube and Wii 
 repository	https://github.com/NaGaa95/dolphin-nx
 file	92144300	c90089f92356a2ee6d923a1a7721c4999dd9595cd26f2900d671a0dd2453c1f3	launcher.nro
 github	https://github.com/NaGaa95/dolphin-nx/releases/download/1.2.3/dolphin-nx2.nro
-app	vita3k-nx2	nro	1.5.0	Vita3K-nx2	NaGaa95 / Vita3K contributors	Emulators	PlayStation Vita emulator for Switch 2 with Vulkan and GameShare. Use full application memory and supply your own firmware, fonts, games and licenses.
+app	vita3k-nx2	nro	1.5.1	Vita3K-nx2	NaGaa95 / Vita3K contributors	Emulators	PlayStation Vita emulator for Switch 2 with Vulkan and GameShare. Use full application memory and supply your own firmware, fonts, games and licenses.
 repository	https://github.com/NaGaa95/Vita3K-nx
-file	89058240	cd325f173b781c6ac4c9487aafcf0781e46def25cc9bbb4cc3d99df6441e4157	launcher.nro
-github	https://github.com/NaGaa95/Vita3K-nx/releases/download/1.5.0/Vita3K-NX2.nro
+file	89173616	b9ff77363f11ebe8aeef47a6442a1be4b295dc5fe081b4b7250d999ecfeb8a60	launcher.nro
+github	https://github.com/NaGaa95/Vita3K-nx/releases/download/1.5.1/Vita3K-NX2.nro
 app	gmca	nro-zip	1.5.0	GMCA	thcolin	Media	Gamepad Media Center Aggregator. Browse and play media with a controller. The Switch 2 build is in beta.
 repository	https://github.com/thcolin/gamepad-media-center-aggregator
 file	49144265	0dc61b231450aab1093b5f62f0f35cc32e772ba7ff369083175664f6d194893c	launcher.nro
@@ -67,10 +67,10 @@ app	blacklist-tool	nro	1.1.0	blacklist-tool	s8n	Tools	System utility to inspect 
 repository	https://github.com/s8n/blacklist-tool
 file	477381	4f49a482668fa2560188c4cb409534e9c802a3e273d2e9a4fc057966f3b7d381	launcher.nro
 github	https://github.com/s8n/blacklist-tool/releases/download/v1.1.0/blacklist-tool-switch2.nro
-app	n-launcher	nro	0.0.43	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
+app	n-launcher	nro	0.0.44	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
 repository	https://github.com/davidkalil10/n-launcher
-file	20530375	1fc5f9525b08d829023c395ed19dea20612a45bd9c3c3661dd3f0728a286158b	launcher.nro
-github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.43/n-launcher.nro
+file	20575431	5e8b304f563d871ffe91eebeb11c9c813df58574532de24c76d677f312d8bd68	launcher.nro
+github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.44/n-launcher.nro
 app	game-vault	nro	0.4.5	Game Vault	flex36ty / Game Vault contributors	Tools	Game and save backup, restore and file transfer utility for Switch 2. Requires the separately installed compatible kaiHEN fsipc-v1 runtime and SD helpers. This download updates only the app; follow the upstream runtime guide. Full backup/restore verification is still pending upstream.
 repository	https://github.com/flex36ty/switch2-gamevault
 file	2289863	d52106c5881a298ad72c2a8e5b62d7a0259204d19d3a8ddcaceedb58c66f2f43	launcher.nro
@@ -115,6 +115,11 @@ app	akira	nro	1.0.5	Akira	Chiaki-ng contributors	Media	Stream from your own Play
 repository	https://github.com/chiaki-ng/akira-ounce
 file	23195068	3f7f27ffc6e86bda0fb11e8579710f1bbf016e8198681904d832794778a7625c	launcher.nro
 github	https://github.com/chiaki-ng/akira-ounce/releases/download/v1.0.5/akira.nro
+app	reset-launch-version	nro-zip	2026.11.21.212918	Reset Launch Version	cainan-c	Tools	View the recorded launch version of installed titles and reset it for a selected title.
+repository	https://github.com/cainan-c/reset-launch-version
+file	1904323	e7daac825161b6a17fe1b4d1a489e7a1580a239051db2658ee84ba931aae62f3	launcher.nro
+zip	961135	da6a82226f22375a7589b5d356f81a03d2d0d1c58926c4b87bb9e62974cecdf6	switch/reset-launch-version.nro
+github	https://github.com/cainan-c/reset-launch-version/releases/download/latest/dist.zip
 app	super-moonlight-nx2	nro	1.0.0	Super Moonlight NX2	davidkalil10 / Azkali	Media	Stream PC games from Sunshine over LAN or the built-in Tailscale tunnel. Requires a Sunshine host and kaiHEN 20261114c or newer. Select H.264 in Settings before streaming; the release notes report an AV1 startup issue.
 repository	https://github.com/davidkalil10/super-moonlight-nx2
 file	13822737	732efef01dae852adfffe2dfee9f027deaa38f2a3167501b1ca53654aef98328	launcher.nro
@@ -127,11 +132,6 @@ app	kaizhar	nro	2126.2-kaizhar3	Kaizhar	wowilookgood / Azahar team	Emulators	Uno
 repository	https://github.com/wowilookgood/kaizhar
 file	34447882	33ced15bae8b53cfbaaacca011175b3c41863dd8185b12dbab896e6e967cbb31	launcher.nro
 github	https://github.com/wowilookgood/kaizhar/releases/download/2126.2-kaizhar3/kaizhar.nro
-app	reset-launch-version	nro-zip	2026.11.21.212918	Reset Launch Version	cainan-c	Tools	View the recorded launch version of installed titles and reset it for a selected title.
-repository	https://github.com/cainan-c/reset-launch-version
-file	1904323	e7daac825161b6a17fe1b4d1a489e7a1580a239051db2658ee84ba931aae62f3	launcher.nro
-zip	961135	da6a82226f22375a7589b5d356f81a03d2d0d1c58926c4b87bb9e62974cecdf6	switch/reset-launch-version.nro
-github	https://github.com/cainan-c/reset-launch-version/releases/download/latest/dist.zip
 app	checkpoint	nro	5.3.0-switch2-3	Checkpoint	FlagBrew / wowilookgood	Tools	Back up and restore game saves from a console interface.
 repository	https://github.com/wowilookgood/Checkpoint
 file	21403221	29ce2ebe25d5c2e2abfff034c35ea1d3b89cfd49c9e955face32e4945b51633b	launcher.nro
@@ -240,6 +240,10 @@ app	switch2now	nro	1.3.0	Switch2NOW	davidkalil10 / Blade-Punisher	Media	Native G
 repository	https://github.com/davidkalil10/Switch2NOW
 file	47569574	2591acba44f99645a9b1de80eac8aef7ae7a8d70083492fd0a4014b8ef38eeb3	launcher.nro
 github	https://github.com/davidkalil10/Switch2NOW/releases/download/v1.3.0/SwitchNOW-switch2.nro
+app	devilutionx	nro	Switch-2-port	DevilutionX	Cerebral-Context / DevilutionX contributors	Games	Switch 2 port of the DevilutionX engine. Requires kaiHEN and game data from your own Diablo installation. Put DIABDAT.MPQ next to the installed NRO.
+repository	https://github.com/Cerebral-Context/DevilutionX
+file	33746527	a359e948c6940bec70bc6b619bedf5e676717093aaa07dee5af64adf24f397ff	launcher.nro
+github	https://github.com/Cerebral-Context/DevilutionX/releases/download/Switch-2-port/devilutionx.nro
 app	nces	nro	release	Nic Cage Eats Stuff	PennyLoafer / Cart1416	Games	Switch 2 port of Nic Cage Eats Stuff. A small arcade homebrew game published as a standalone NRO.
 repository	https://github.com/PennyLoafer5/nces-switch2
 file	22086845	92325e17e71faa6d8f74a9e941c0b82b19118b31d0024c2131ebd3ec6b8fa384	launcher.nro
@@ -264,10 +268,6 @@ app	chocolate-doom	nro	20261114	Chocolate Doom	kurumuz / Chocolate Doom contribu
 repository	https://github.com/kurumuz/chocolate-doom-nx
 file	19391430	fead81ce9a3c6303f874453c6e402a62a350c9b42a9b5a3384b3fbfb56310108	launcher.nro
 github	https://github.com/kurumuz/chocolate-doom-nx/releases/download/20261114/doom.nro
-app	devilutionx	nro	Switch-2-port	DevilutionX	Cerebral-Context / DevilutionX contributors	Games	Switch 2 port of the DevilutionX engine. Requires kaiHEN and game data from your own Diablo installation. Put DIABDAT.MPQ next to the installed NRO.
-repository	https://github.com/Cerebral-Context/DevilutionX
-file	33746527	a359e948c6940bec70bc6b619bedf5e676717093aaa07dee5af64adf24f397ff	launcher.nro
-github	https://github.com/Cerebral-Context/DevilutionX/releases/download/Switch-2-port/devilutionx.nro
 app	internal-speakers	nro	1.0.0-ounce	Force Internal Speakers	souldbminerr / paulocode	Tools	Route sound to the built-in speakers while the console is docked.
 repository	https://github.com/souldbminerr/switch_internal_speakers_nro
 file	364711	4c2c1eab0f6114122a5216938ff027d70c7e27ded3ab728b35317ba09d1d9bff	launcher.nro
