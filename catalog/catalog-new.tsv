@@ -81,10 +81,10 @@ app	brewstore	nro	1.5.2	Brewstore	HerXayah	Tools	Homebrew catalog and downloader
 repository	https://github.com/HerXayah/brewstore
 file	1045542	be0a142aa170cf6c7eb2852ba4196ab69afe66e833c9595859d1c0b26234422a	launcher.nro
 github	https://github.com/HerXayah/brewstore/releases/download/1.5.2/brewstore.nro
-app	sw2transfer	nro	2.0.2	SW2Transfer	Rodpad	Tools	Multi-connection file transfer and file management server for Switch 2. Use the upstream sw2xfer.py client on your PC; see the repository for setup.
+app	sw2transfer	nro	2.2.0	SW2Transfer	Rodpad	Tools	Multi-connection file transfer and file management server for Switch 2. Use the upstream sw2xfer.py client on your PC; see the repository for setup.
 repository	https://github.com/Rodpad/SW2Transfer
-file	21380645	7738e3263b0396a182c9088d0ff4531702019d3c887d81a5e245b39c323e3854	launcher.nro
-github	https://github.com/Rodpad/SW2Transfer/releases/download/v2.0.2/sw2transfer.nro
+file	22282105	20dcab9ccc675012fcf16267d078805fd3a59fa3c92f6a2581e9809ac52bc760	launcher.nro
+github	https://github.com/Rodpad/SW2Transfer/releases/download/v2.2.0/sw2transfer.nro
 app	ppsspp-xitrix	nro	0.1.0	PPSSPP (XITRIX GameShare)	XITRIX / PPSSPP contributors	Emulators	Separate PPSSPP port for Switch 2 under kaiHEN. Includes experimental GameShare for local multiplayer with a second, unmodified Switch. Supply your own PSP games; see upstream for supported GameShare setup. This is distinct from davidkalil10's fork.
 repository	https://github.com/XITRIX/ppsspp-nx2
 file	66816508	9351dbb8cc4950c204d8ddf9d962fdaab05e6ed28e2ace754d3a25d79afdaff3	launcher.nro
