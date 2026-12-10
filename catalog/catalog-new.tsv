@@ -53,10 +53,10 @@ app	blacklist-tool	nro	1.1.0	blacklist-tool	s8n	Tools	System utility to inspect 
 repository	https://github.com/s8n/blacklist-tool
 file	477381	4f49a482668fa2560188c4cb409534e9c802a3e273d2e9a4fc057966f3b7d381	launcher.nro
 github	https://github.com/s8n/blacklist-tool/releases/download/v1.1.0/blacklist-tool-switch2.nro
-app	n-launcher	nro	0.0.44	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
+app	n-launcher	nro	0.0.45	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
 repository	https://github.com/davidkalil10/n-launcher
-file	20575431	5e8b304f563d871ffe91eebeb11c9c813df58574532de24c76d677f312d8bd68	launcher.nro
-github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.44/n-launcher.nro
+file	20575431	0c02dbd0945dfe1ab8df57437f77d0d6aafcec5c41ff4cf212ec480e11ec0f1c	launcher.nro
+github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.45/n-launcher.nro
 app	game-vault	nro	0.4.5	Game Vault	flex36ty / Game Vault contributors	Tools	Game and save backup, restore and file transfer utility for Switch 2. Requires the separately installed compatible kaiHEN fsipc-v1 runtime and SD helpers. This download updates only the app; follow the upstream runtime guide. Full backup/restore verification is still pending upstream.
 repository	https://github.com/flex36ty/switch2-gamevault
 file	2289863	d52106c5881a298ad72c2a8e5b62d7a0259204d19d3a8ddcaceedb58c66f2f43	launcher.nro
