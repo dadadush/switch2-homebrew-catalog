@@ -99,22 +99,22 @@ app	cemu-nx2	nro	1.4.1	Cemu-NX2 (TheAJLive)	TheAJLive / Cemu team	Emulators	Wii 
 repository	https://github.com/TheAJLive/Cemu-NX2
 file	89892006	2e3faff528d0928bf48c5bd48743d62c31e58a45dd4d5b8fe080804a2c81643d	launcher.nro
 github	https://github.com/TheAJLive/Cemu-NX2/releases/download/v1.4.1/cemu-switch2.nro
-app	sw2transfer	nro	2.2.0	SW2Transfer	Rodpad	Tools	Multi-connection file transfer and file management server for Switch 2. Use the upstream sw2xfer.py client on your PC; see the repository for setup.
+app	sw2transfer	nro	2.2.1	SW2Transfer	Rodpad	Tools	Multi-connection file transfer and file management server for Switch 2. Use the upstream sw2xfer.py client on your PC; see the repository for setup.
 repository	https://github.com/Rodpad/SW2Transfer
-file	22282105	20dcab9ccc675012fcf16267d078805fd3a59fa3c92f6a2581e9809ac52bc760	launcher.nro
-github	https://github.com/Rodpad/SW2Transfer/releases/download/v2.2.0/sw2transfer.nro
-app	ppsspp-xitrix	nro	0.1.0	PPSSPP (XITRIX GameShare)	XITRIX / PPSSPP contributors	Emulators	Separate PPSSPP port for Switch 2 under kaiHEN. Includes experimental GameShare for local multiplayer with a second, unmodified Switch. Supply your own PSP games; see upstream for supported GameShare setup. This is distinct from davidkalil10's fork.
-repository	https://github.com/XITRIX/ppsspp-nx2
-file	66816508	9351dbb8cc4950c204d8ddf9d962fdaab05e6ed28e2ace754d3a25d79afdaff3	launcher.nro
-github	https://github.com/XITRIX/ppsspp-nx2/releases/download/v0.1.0/PPSSPP-NX2.nro
+file	22315125	99c22631e1f8ef1e8fd293dcf74eca5ed9dd1d41a28ed51ae379c1337ec9c462	launcher.nro
+github	https://github.com/Rodpad/SW2Transfer/releases/download/v2.2.1/sw2transfer.nro
 app	sw2nes	nro	2.18.2	SW2NES	Rodpad	Emulators	Play your local NES and Famicom games on Switch 2. Includes save states and on-screen playback settings.
 repository	https://github.com/Rodpad/SW2NES
 file	44150862	aa8b23f63d2b52524412ff37845005eb2fcfda7c67e528798c3685e584a9d429	launcher.nro
 github	https://github.com/Rodpad/SW2NES/releases/download/v2.18.2/sw2nes.nro
-app	akira	nro	1.0.5	Akira	Chiaki-ng contributors	Media	Stream from your own PlayStation over Remote Play.
+app	ppsspp-xitrix	nro	0.1.0	PPSSPP (XITRIX GameShare)	XITRIX / PPSSPP contributors	Emulators	Separate PPSSPP port for Switch 2 under kaiHEN. Includes experimental GameShare for local multiplayer with a second, unmodified Switch. Supply your own PSP games; see upstream for supported GameShare setup. This is distinct from davidkalil10's fork.
+repository	https://github.com/XITRIX/ppsspp-nx2
+file	66816508	9351dbb8cc4950c204d8ddf9d962fdaab05e6ed28e2ace754d3a25d79afdaff3	launcher.nro
+github	https://github.com/XITRIX/ppsspp-nx2/releases/download/v0.1.0/PPSSPP-NX2.nro
+app	akira	nro	1.0.8	Akira	Chiaki-ng contributors	Media	Stream from your own PlayStation over Remote Play.
 repository	https://github.com/chiaki-ng/akira-ounce
-file	23195068	3f7f27ffc6e86bda0fb11e8579710f1bbf016e8198681904d832794778a7625c	launcher.nro
-github	https://github.com/chiaki-ng/akira-ounce/releases/download/v1.0.5/akira.nro
+file	23228428	8d51274bf8534bc89aff09abdcfbe423acfcd04033e65d1a0fbd7a726eca0484	launcher.nro
+github	https://github.com/chiaki-ng/akira-ounce/releases/download/v1.0.8/akira.nro
 app	reset-launch-version	nro-zip	2026.11.21.212918	Reset Launch Version	cainan-c	Tools	View the recorded launch version of installed titles and reset it for a selected title.
 repository	https://github.com/cainan-c/reset-launch-version
 file	1904323	e7daac825161b6a17fe1b4d1a489e7a1580a239051db2658ee84ba931aae62f3	launcher.nro
@@ -200,6 +200,10 @@ app	pksm	nro	10.4.0-switch2-1	PKSM	FlagBrew / wowilookgood	Tools	Manage compatib
 repository	https://github.com/wowilookgood/PKSM
 file	28274964	5d406215feba4c33483829855b21eaad18be5e2142b0ab3204dc2e3d63a2f860	launcher.nro
 github	https://github.com/wowilookgood/PKSM/releases/download/10.4.0-switch2-1/PKSM-hen.nro
+app	switch2now	nro	1.3.0	Switch2NOW	davidkalil10 / Blade-Punisher	Media	Native GeForce NOW client for Switch 2. Requires a GeForce NOW account, a supported region and an internet connection. Uses the dedicated Switch 2 build.
+repository	https://github.com/davidkalil10/Switch2NOW
+file	47569574	2591acba44f99645a9b1de80eac8aef7ae7a8d70083492fd0a4014b8ef38eeb3	launcher.nro
+github	https://github.com/davidkalil10/Switch2NOW/releases/download/v1.3.0/SwitchNOW-switch2.nro
 app	switchfin-nx2	nro	1.0.3	Switchfin NX2	Lucaspec72 / Switchfin contributors	Media	Native Jellyfin client using the Switch 2 port by Lucaspec72. Requires access to your Jellyfin server. This is the dedicated Switch 2 build.
 repository	https://github.com/Lucaspec72/switchfin
 file	42790523	3b21d33743423385313411fcc890932ce186f846ee3752d782dbcf6428b53e9e	launcher.nro
@@ -232,14 +236,14 @@ app	stremnx2	nro	0.3.2	StremNX2	davidkalil10 / denpingus	Media	Unofficial Stremi
 repository	https://github.com/davidkalil10/StremNX2
 file	41582595	f333ee836ba596e8fa596eaa854e09c0b00efdc859f14604394c7adeb5d47fd7	launcher.nro
 github	https://github.com/davidkalil10/StremNX2/releases/download/v0.3.2/stremnx-switch2.nro
+app	sw2snes	nro	1.6.2	SW2SNES	Rodpad / Snes9x contributors	Emulators	SNES emulator for Switch 2 based on Snes9x. Includes save states, rewind, shaders and a cover grid. Supply your own games in /roms/snes or choose another folder in Settings.
+repository	https://github.com/Rodpad/SW2SNES
+file	43838656	98bf2a116a7197f51b6f67c248ede00d39a5505796c25198e1e3eaa5007655a7	launcher.nro
+github	https://github.com/Rodpad/SW2SNES/releases/download/v1.6.2/sw2snes.nro
 app	switch2homebrew-store	nro	0.5.2	Switch2Homebrew Store	coldbreathAI	Tools	Browse and install homebrew from the Switch2Homebrew.com catalog directly on Switch 2.
 repository	https://github.com/coldbreathAI/Switch2Homebrew-Store
 file	46272577	bc33efd71e467b810cda71467e5710331e8f35aa780d7acdfc3cd448b0689a2d	launcher.nro
 github	https://github.com/coldbreathAI/Switch2Homebrew-Store/releases/download/v0.5.2/Switch2Homebrew-Store-v0.5.2.nro
-app	switch2now	nro	1.3.0	Switch2NOW	davidkalil10 / Blade-Punisher	Media	Native GeForce NOW client for Switch 2. Requires a GeForce NOW account, a supported region and an internet connection. Uses the dedicated Switch 2 build.
-repository	https://github.com/davidkalil10/Switch2NOW
-file	47569574	2591acba44f99645a9b1de80eac8aef7ae7a8d70083492fd0a4014b8ef38eeb3	launcher.nro
-github	https://github.com/davidkalil10/Switch2NOW/releases/download/v1.3.0/SwitchNOW-switch2.nro
 app	devilutionx	nro	Switch-2-port	DevilutionX	Cerebral-Context / DevilutionX contributors	Games	Switch 2 port of the DevilutionX engine. Requires kaiHEN and game data from your own Diablo installation. Put DIABDAT.MPQ next to the installed NRO.
 repository	https://github.com/Cerebral-Context/DevilutionX
 file	33746527	a359e948c6940bec70bc6b619bedf5e676717093aaa07dee5af64adf24f397ff	launcher.nro
@@ -256,10 +260,6 @@ app	ppsspp-davidkalil	nro	1.1.9	PPSSPP (davidkalil10)	davidkalil10 / PPSSPP cont
 repository	https://github.com/davidkalil10/ppsspp-nx2
 file	67165694	5ada96c313055aa56391c0468efc72ea46a33944dea8436e420318b33a45948f	launcher.nro
 github	https://github.com/davidkalil10/ppsspp-nx2/releases/download/v1.1.9/PPSSPP-switch2.nro
-app	sw2snes	nro	1.6.2	SW2SNES	Rodpad / Snes9x contributors	Emulators	SNES emulator for Switch 2 based on Snes9x. Includes save states, rewind, shaders and a cover grid. Supply your own games in /roms/snes or choose another folder in Settings.
-repository	https://github.com/Rodpad/SW2SNES
-file	43838656	98bf2a116a7197f51b6f67c248ede00d39a5505796c25198e1e3eaa5007655a7	launcher.nro
-github	https://github.com/Rodpad/SW2SNES/releases/download/v1.6.2/sw2snes.nro
 app	switch2iptv	nro	1.0.8	Switch2 IPTV	davidkalil10	Media	Watch TV from your own M3U playlists or Xtream Codes service. Supports program guides, favourites and playback history. The interface is in Portuguese.
 repository	https://github.com/davidkalil10/switch2iptv
 file	47106853	70b76e5a8f8c9df425936c5a8d3d6b9ade049863398b5fd2ac2d52810957074b	launcher.nro
