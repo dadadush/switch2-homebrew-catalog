@@ -114,14 +114,14 @@ app	jksv-ns2	nro	1.0.2	JKSV-NS2	Aster145 / J-D-K (JK)	Tools	Save manager port fo
 repository	https://github.com/Aster145/JKSV-NS2
 file	20666727	0ecc78915df63cefba0229102e7b378d1fefcbcfe424345125e2998553ca317c	launcher.nro
 github	https://github.com/Aster145/JKSV-NS2/releases/download/v1.0.2/JKSV-NS2-1.0.2.nro
-app	kaitube	nro	0.0.2-beta	KaiTube	Sank-kab	Media	Experimental native YouTube client for Switch 2.
-repository	https://github.com/Sank-kab/KaiTube
-file	47938914	6c6b57dbf16629d864135761f31c9f4410fdef9ffd66db7ff0af47a08e2c5c6a	launcher.nro
-github	https://github.com/Sank-kab/KaiTube/releases/download/v0.0.2-beta/KaiTube-beta0.0.2.nro
 app	sw2ps2	nro	1.8.2	SW2PS2	Rodpad / OunceSX2 contributors	Emulators	Early PlayStation 2 emulator for Switch 2 under kaiHEN, based on OunceSX2. Supply your own BIOS in /bios/ps2 and game dumps in /roms/ps2, or configure other folders. Includes per-game settings, save states and experimental Multitap support.
 repository	https://github.com/Rodpad/SW2PS2
 file	75685365	64311c45b81c1f5c663284e78f43ef2c09b09ce00bf4226fe01c0a567bcde192	launcher.nro
 github	https://github.com/Rodpad/SW2PS2/releases/download/v1.8.2/sw2ps2.nro
+app	kaitube	nro	0.0.2-beta	KaiTube	Sank-kab	Media	Experimental native YouTube client for Switch 2.
+repository	https://github.com/Sank-kab/KaiTube
+file	47938914	6c6b57dbf16629d864135761f31c9f4410fdef9ffd66db7ff0af47a08e2c5c6a	launcher.nro
+github	https://github.com/Sank-kab/KaiTube/releases/download/v0.0.2-beta/KaiTube-beta0.0.2.nro
 app	toronja	nro	0.9.37	Toronja (Switch 2)	Olmectron / Azahar and Dekopon contributors	Emulators	Nintendo 3DS emulator fork with Switch 2 rendering improvements and experimental GameShare. Uses the dedicated Switch 2 build; provide your own game dumps. On first launch it can rename /switch/dekopon to /switch/toronja and move existing data; back up that folder if keeping both apps.
 repository	https://github.com/Olmectron/toronja
 file	33451020	8bf2a11853dfa1dcad1f5afe7c13f6f7fb375470283aac9339f4117273283b05	launcher.nro
@@ -222,6 +222,10 @@ app	devilutionx	nro	Switch-2-port	DevilutionX	Cerebral-Context / DevilutionX con
 repository	https://github.com/Cerebral-Context/DevilutionX
 file	33746527	a359e948c6940bec70bc6b619bedf5e676717093aaa07dee5af64adf24f397ff	launcher.nro
 github	https://github.com/Cerebral-Context/DevilutionX/releases/download/Switch-2-port/devilutionx.nro
+app	melonds-nx2	nro	1.2	melonDS-NX2	Clutch0011 / melonDS contributors	Emulators	Beta Nintendo DS emulator for Switch 2. Uses FreeBIOS by default and can also use your own BIOS and firmware. Supply your own DS games.
+repository	https://github.com/Clutch0011/melonDS-NX2
+file	21231142	946e8b13bc836229c53102037745234832c676c1c2b4ae31a519b0a30fe2e6f8	launcher.nro
+github	https://github.com/Clutch0011/melonDS-NX2/releases/download/v1.2/melonDS-NX2.nro
 app	nces	nro	release	Nic Cage Eats Stuff	PennyLoafer / Cart1416	Games	Switch 2 port of Nic Cage Eats Stuff. A small arcade homebrew game published as a standalone NRO.
 repository	https://github.com/PennyLoafer5/nces-switch2
 file	22086845	92325e17e71faa6d8f74a9e941c0b82b19118b31d0024c2131ebd3ec6b8fa384	launcher.nro
@@ -250,10 +254,6 @@ app	kairadio	nro	1.7.0	KaiRadio	mizuiroame	Media	Listen to internet radio and po
 repository	https://github.com/mizuiroame/kairadio
 file	22049107	c0945c76b63e65b82203abd0e387fd9f2a25ec252c23cf7330866327634c7534	launcher.nro
 github	https://github.com/mizuiroame/kairadio/releases/download/v1.7.0/KaiRadio.nro
-app	melonds-nx2	nro	1.2	melonDS-NX2	Clutch0011 / melonDS contributors	Emulators	Beta Nintendo DS emulator for Switch 2. Uses FreeBIOS by default and can also use your own BIOS and firmware. Supply your own DS games.
-repository	https://github.com/Clutch0011/melonDS-NX2
-file	21231142	946e8b13bc836229c53102037745234832c676c1c2b4ae31a519b0a30fe2e6f8	launcher.nro
-github	https://github.com/Clutch0011/melonDS-NX2/releases/download/v1.2/melonDS-NX2.nro
 app	wiliwili-plus	nro	1.6.3	wiliwili-plus	thedavidweng / wiliwili contributors	Media	Bilibili video client for Switch 2 with danmaku, playback settings and multiple CDN options. Requires kaiHEN and an internet connection.
 repository	https://github.com/thedavidweng/wiliwili-plus
 file	42032383	4170ab02530cdf7bc9869d04bc6e7c403af91431c119525eb839fdc3dd9eb157	launcher.nro
