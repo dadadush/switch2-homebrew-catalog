@@ -89,10 +89,10 @@ app	sw2nes	nro	2.18.2	SW2NES	Rodpad	Emulators	Play your local NES and Famicom ga
 repository	https://github.com/Rodpad/SW2NES
 file	44150862	aa8b23f63d2b52524412ff37845005eb2fcfda7c67e528798c3685e584a9d429	launcher.nro
 github	https://github.com/Rodpad/SW2NES/releases/download/v2.18.2/sw2nes.nro
-app	akira	nro	1.0.8	Akira	Chiaki-ng contributors	Media	Stream from your own PlayStation over Remote Play.
+app	akira	nro	1.0.9	Akira	Chiaki-ng contributors	Media	Stream from your own PlayStation over Remote Play.
 repository	https://github.com/chiaki-ng/akira-ounce
-file	23228428	8d51274bf8534bc89aff09abdcfbe423acfcd04033e65d1a0fbd7a726eca0484	launcher.nro
-github	https://github.com/chiaki-ng/akira-ounce/releases/download/v1.0.8/akira.nro
+file	23479012	0072adb5060f145304b8aa74123a09447e36f07e57cdfb0ed7ccdfde7beb1f27	launcher.nro
+github	https://github.com/chiaki-ng/akira-ounce/releases/download/v1.0.9/akira.nro
 app	ppsspp-xitrix	nro	0.1.0	PPSSPP (XITRIX GameShare)	XITRIX / PPSSPP contributors	Emulators	Separate PPSSPP port for Switch 2 under kaiHEN. Includes experimental GameShare for local multiplayer with a second, unmodified Switch. Supply your own PSP games; see upstream for supported GameShare setup. This is distinct from davidkalil10's fork.
 repository	https://github.com/XITRIX/ppsspp-nx2
 file	66816508	9351dbb8cc4950c204d8ddf9d962fdaab05e6ed28e2ace754d3a25d79afdaff3	launcher.nro
@@ -117,14 +117,14 @@ app	eden	nro	0.7.0	Eden (Switch 2 PoC)	Olmectron / Eden contributors	Emulators	E
 repository	https://github.com/Olmectron/eden-switch2-poc
 file	42547397	6e690fcf5f6942bf52bbf1d455d344f3c8fd42309dcda9cc11f71bfcc691877c	launcher.nro
 github	https://github.com/Olmectron/eden-switch2-poc/releases/download/v0.7.0/eden.nro
-app	kaitube	nro	0.0.2-beta	KaiTube	Sank-kab	Media	Experimental native YouTube client for Switch 2.
-repository	https://github.com/Sank-kab/KaiTube
-file	47938914	6c6b57dbf16629d864135761f31c9f4410fdef9ffd66db7ff0af47a08e2c5c6a	launcher.nro
-github	https://github.com/Sank-kab/KaiTube/releases/download/v0.0.2-beta/KaiTube-beta0.0.2.nro
 app	sw2ps2	nro	1.8.2	SW2PS2	Rodpad / OunceSX2 contributors	Emulators	Early PlayStation 2 emulator for Switch 2 under kaiHEN, based on OunceSX2. Supply your own BIOS in /bios/ps2 and game dumps in /roms/ps2, or configure other folders. Includes per-game settings, save states and experimental Multitap support.
 repository	https://github.com/Rodpad/SW2PS2
 file	75685365	64311c45b81c1f5c663284e78f43ef2c09b09ce00bf4226fe01c0a567bcde192	launcher.nro
 github	https://github.com/Rodpad/SW2PS2/releases/download/v1.8.2/sw2ps2.nro
+app	kaitube	nro	0.0.2-beta	KaiTube	Sank-kab	Media	Experimental native YouTube client for Switch 2.
+repository	https://github.com/Sank-kab/KaiTube
+file	47938914	6c6b57dbf16629d864135761f31c9f4410fdef9ffd66db7ff0af47a08e2c5c6a	launcher.nro
+github	https://github.com/Sank-kab/KaiTube/releases/download/v0.0.2-beta/KaiTube-beta0.0.2.nro
 app	toronja	nro	0.9.37	Toronja (Switch 2)	Olmectron / Azahar and Dekopon contributors	Emulators	Nintendo 3DS emulator fork with Switch 2 rendering improvements and experimental GameShare. Uses the dedicated Switch 2 build; provide your own game dumps. On first launch it can rename /switch/dekopon to /switch/toronja and move existing data; back up that folder if keeping both apps.
 repository	https://github.com/Olmectron/toronja
 file	33451020	8bf2a11853dfa1dcad1f5afe7c13f6f7fb375470283aac9339f4117273283b05	launcher.nro
@@ -153,6 +153,10 @@ app	sshd	nro	1.0.0	sshd for Switch 2	shubshub	Tools	SSH and SFTP server for Swit
 repository	https://github.com/shubshub/sshd-switch2
 file	788677	68f79a261dfdb3f1c1c0306f1a1b8b2e304596273ad7a9376aee3b55ee984677	launcher.nro
 github	https://github.com/shubshub/sshd-switch2/releases/download/v1.0.0/sshd.nro
+app	kailocale	nro	0.1.1	KaiLocale	thedavidweng	Tools	Change the Switch 2 system language from homebrew. Lists languages reported by the console and works offline. Tested upstream on firmware 23.0.1 with kaiHEN.
+repository	https://github.com/thedavidweng/kailocale
+file	2938427	5d1c92bed97978d747e80b3f3714b8788e3fbc5333bcbb174d0dd5b2a0f93983	launcher.nro
+github	https://github.com/thedavidweng/kailocale/releases/download/v0.1.1/KaiLocale.nro
 app	nxgallery	nro	2.0.0-switch2-1	NXGallery	iUltimateLP / wowilookgood	Media	View console captures and transfer them to a browser over your local network.
 repository	https://github.com/wowilookgood/NXGallery
 file	20421866	86574515d2a5d61cbbb44411503ac888a2725375d9d864c8f0cec0efd3e9e0a2	launcher.nro
@@ -169,10 +173,6 @@ app	green-nx	nro	1.0.31pre1-switch2	Green-NX	davidkalil10 / atjike	Media	Cloud g
 repository	https://github.com/davidkalil10/green-nx_switch-2
 file	22575167	11bea13202099c530f1b4e7bc9a58300430e2de4e6b3d213af460639fe51d9c4	launcher.nro
 github	https://github.com/davidkalil10/green-nx_switch-2/releases/download/v1.0.31pre1-switch2/green-nx-switch2.nro
-app	kailocale	nro	0.1.1	KaiLocale	thedavidweng	Tools	Change the Switch 2 system language from homebrew. Lists languages reported by the console and works offline. Tested upstream on firmware 23.0.1 with kaiHEN.
-repository	https://github.com/thedavidweng/kailocale
-file	2938427	5d1c92bed97978d747e80b3f3714b8788e3fbc5333bcbb174d0dd5b2a0f93983	launcher.nro
-github	https://github.com/thedavidweng/kailocale/releases/download/v0.1.1/KaiLocale.nro
 app	mgba	nro	1.0.0	mGBA	jackspence7 / mGBA team	Emulators	Native mGBA port for Switch 2 homebrew. Play your own GBA games with sound, save states and screen modes. GB/GBC support is present but was not tested by the port author.
 repository	https://github.com/jackspence7/GBA-kaiHEN
 file	18192371	d36444da81498d6cae058745117f659a3cfb3d2fffb609bfbcf05a4a98c820ae	launcher.nro
