@@ -86,6 +86,10 @@ app	sw2nes	nro	2.18.2	SW2NES	Rodpad	Emulators	Play your local NES and Famicom ga
 repository	https://github.com/Rodpad/SW2NES
 file	44150862	aa8b23f63d2b52524412ff37845005eb2fcfda7c67e528798c3685e584a9d429	launcher.nro
 github	https://github.com/Rodpad/SW2NES/releases/download/v2.18.2/sw2nes.nro
+app	super-moonlight-nx2	nro	1.0.0	Super Moonlight NX2	davidkalil10 / Azkali	Media	Stream PC games from Sunshine over LAN or the built-in Tailscale tunnel. Requires a Sunshine host and kaiHEN 20261114c or newer. Select H.264 in Settings before streaming; the release notes report an AV1 startup issue.
+repository	https://github.com/davidkalil10/super-moonlight-nx2
+file	13822737	732efef01dae852adfffe2dfee9f027deaa38f2a3167501b1ca53654aef98328	launcher.nro
+github	https://github.com/davidkalil10/super-moonlight-nx2/releases/download/v1.0.0/super-moonlight-nx2.nro
 app	akira	nro	1.0.9	Akira	Chiaki-ng contributors	Media	Stream from your own PlayStation over Remote Play.
 repository	https://github.com/chiaki-ng/akira-ounce
 file	23479012	0072adb5060f145304b8aa74123a09447e36f07e57cdfb0ed7ccdfde7beb1f27	launcher.nro
@@ -94,10 +98,6 @@ app	ppsspp-xitrix	nro	0.1.0	PPSSPP (XITRIX GameShare)	XITRIX / PPSSPP contributo
 repository	https://github.com/XITRIX/ppsspp-nx2
 file	66816508	9351dbb8cc4950c204d8ddf9d962fdaab05e6ed28e2ace754d3a25d79afdaff3	launcher.nro
 github	https://github.com/XITRIX/ppsspp-nx2/releases/download/v0.1.0/PPSSPP-NX2.nro
-app	super-moonlight-nx2	nro	1.0.0	Super Moonlight NX2	davidkalil10 / Azkali	Media	Stream PC games from Sunshine over LAN or the built-in Tailscale tunnel. Requires a Sunshine host and kaiHEN 20261114c or newer. Select H.264 in Settings before streaming; the release notes report an AV1 startup issue.
-repository	https://github.com/davidkalil10/super-moonlight-nx2
-file	13822737	732efef01dae852adfffe2dfee9f027deaa38f2a3167501b1ca53654aef98328	launcher.nro
-github	https://github.com/davidkalil10/super-moonlight-nx2/releases/download/v1.0.0/super-moonlight-nx2.nro
 app	jksv-ns2	nro	1.0.2	JKSV-NS2	Aster145 / J-D-K (JK)	Tools	Save manager port for Switch 2 under kaiHEN. Back up and restore saves; backups are stored in /JKSV/. Close games before restoring. The interface defaults to Simplified Chinese; English and Japanese are available in Settings after restarting.
 repository	https://github.com/Aster145/JKSV-NS2
 file	20666727	0ecc78915df63cefba0229102e7b378d1fefcbcfe424345125e2998553ca317c	launcher.nro
@@ -170,6 +170,10 @@ app	green-nx	nro	1.0.31pre1-switch2	Green-NX	davidkalil10 / atjike	Media	Cloud g
 repository	https://github.com/davidkalil10/green-nx_switch-2
 file	22575167	11bea13202099c530f1b4e7bc9a58300430e2de4e6b3d213af460639fe51d9c4	launcher.nro
 github	https://github.com/davidkalil10/green-nx_switch-2/releases/download/v1.0.31pre1-switch2/green-nx-switch2.nro
+app	melonds-nx2	nro	3.0	melonDS-NX2	Clutch0011 / melonDS contributors	Emulators	Beta Nintendo DS emulator for Switch 2. Uses FreeBIOS by default and can also use your own BIOS and firmware. Supply your own DS games.
+repository	https://github.com/Clutch0011/melonDS-NX2
+file	21530150	7aa04f5fcd3e47bf7ed9c4091f3ed27fe46402b8ba42104cdc51b1ad94330d62	launcher.nro
+github	https://github.com/Clutch0011/melonDS-NX2/releases/download/v3.0/melonDS-NX2.nro
 app	mgba	nro	1.0.0	mGBA	jackspence7 / mGBA team	Emulators	Native mGBA port for Switch 2 homebrew. Play your own GBA games with sound, save states and screen modes. GB/GBC support is present but was not tested by the port author.
 repository	https://github.com/jackspence7/GBA-kaiHEN
 file	18192371	d36444da81498d6cae058745117f659a3cfb3d2fffb609bfbcf05a4a98c820ae	launcher.nro
@@ -198,10 +202,6 @@ app	kaireader	nro	1.3.0	KaiReader	mizuiroame	Media	Read DRM-free EPUB, PDF and c
 repository	https://github.com/mizuiroame/kaireader
 file	27298530	5cfe652f4a3e56e41814ffe177411cb98046c92f94953a170a45c68c6dd0987b	launcher.nro
 github	https://github.com/mizuiroame/kaireader/releases/download/v1.3.0/KaiReader.nro
-app	melonds-nx2	nro	3.0	melonDS-NX2	Clutch0011 / melonDS contributors	Emulators	Beta Nintendo DS emulator for Switch 2. Uses FreeBIOS by default and can also use your own BIOS and firmware. Supply your own DS games.
-repository	https://github.com/Clutch0011/melonDS-NX2
-file	21530150	7aa04f5fcd3e47bf7ed9c4091f3ed27fe46402b8ba42104cdc51b1ad94330d62	launcher.nro
-github	https://github.com/Clutch0011/melonDS-NX2/releases/download/v3.0/melonDS-NX2.nro
 app	openrct2	nro	1.0-ounce	OpenRCT2	souldbminerr / OpenRCT2 team	Games	Switch 2 port of OpenRCT2 with mouse and gamepad controls. Requires your own RollerCoaster Tycoon data in /switch/openrct2/rct2/ (or rct1/ for RCT1). The download contains the engine, not the original game.
 repository	https://github.com/souldbminerr/OpenRCT2-Switch
 file	34373336	9c129e383c5f48186ca46a10e7ed1c221e4057b8e4943bff01a8a2d18a7782f4	launcher.nro
