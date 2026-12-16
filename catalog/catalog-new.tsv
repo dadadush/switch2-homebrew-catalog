@@ -81,10 +81,10 @@ app	brewstore	nro	1.6.2	Brewstore	HerXayah	Tools	Homebrew catalog and downloader
 repository	https://github.com/HerXayah/brewstore
 file	1056064	5dd1ea77f42211d5de214054be1570d9705b915a4e136cce1400f69098f658f2	launcher.nro
 github	https://github.com/HerXayah/brewstore/releases/download/1.6.2/brewstore.nro
-app	sw2transfer	nro	2.2.1	SW2Transfer	Rodpad	Tools	Multi-connection file transfer and file management server for Switch 2. Use the upstream sw2xfer.py client on your PC; see the repository for setup.
+app	sw2transfer	nro	2.2.2	SW2Transfer	Rodpad	Tools	Multi-connection file transfer and file management server for Switch 2. Use the upstream sw2xfer.py client on your PC; see the repository for setup.
 repository	https://github.com/Rodpad/SW2Transfer
-file	22315125	99c22631e1f8ef1e8fd293dcf74eca5ed9dd1d41a28ed51ae379c1337ec9c462	launcher.nro
-github	https://github.com/Rodpad/SW2Transfer/releases/download/v2.2.1/sw2transfer.nro
+file	22361205	970a3f876fc17b45c1164e82679a635225f2fc49ded02c2fa967c531de51d1c8	launcher.nro
+github	https://github.com/Rodpad/SW2Transfer/releases/download/v2.2.2/sw2transfer.nro
 app	sw2nes	nro	2.18.2	SW2NES	Rodpad	Emulators	Play your local NES and Famicom games on Switch 2. Includes save states and on-screen playback settings.
 repository	https://github.com/Rodpad/SW2NES
 file	44150862	aa8b23f63d2b52524412ff37845005eb2fcfda7c67e528798c3685e584a9d429	launcher.nro
@@ -97,14 +97,14 @@ app	akira	nro	1.0.9	Akira	Chiaki-ng contributors	Media	Stream from your own Play
 repository	https://github.com/chiaki-ng/akira-ounce
 file	23479012	0072adb5060f145304b8aa74123a09447e36f07e57cdfb0ed7ccdfde7beb1f27	launcher.nro
 github	https://github.com/chiaki-ng/akira-ounce/releases/download/v1.0.9/akira.nro
-app	ppsspp-xitrix	nro	0.1.0	PPSSPP (XITRIX GameShare)	XITRIX / PPSSPP contributors	Emulators	Separate PPSSPP port for Switch 2 under kaiHEN. Includes experimental GameShare for local multiplayer with a second, unmodified Switch. Supply your own PSP games; see upstream for supported GameShare setup. This is distinct from davidkalil10's fork.
-repository	https://github.com/XITRIX/ppsspp-nx2
-file	66816508	9351dbb8cc4950c204d8ddf9d962fdaab05e6ed28e2ace754d3a25d79afdaff3	launcher.nro
-github	https://github.com/XITRIX/ppsspp-nx2/releases/download/v0.1.0/PPSSPP-NX2.nro
 app	jksv-ns2	nro	1.0.2	JKSV-NS2	Aster145 / J-D-K (JK)	Tools	Save manager port for Switch 2 under kaiHEN. Back up and restore saves; backups are stored in /JKSV/. Close games before restoring. The interface defaults to Simplified Chinese; English and Japanese are available in Settings after restarting.
 repository	https://github.com/Aster145/JKSV-NS2
 file	20666727	0ecc78915df63cefba0229102e7b378d1fefcbcfe424345125e2998553ca317c	launcher.nro
 github	https://github.com/Aster145/JKSV-NS2/releases/download/v1.0.2/JKSV-NS2-1.0.2.nro
+app	ppsspp-xitrix	nro	0.1.0	PPSSPP (XITRIX GameShare)	XITRIX / PPSSPP contributors	Emulators	Separate PPSSPP port for Switch 2 under kaiHEN. Includes experimental GameShare for local multiplayer with a second, unmodified Switch. Supply your own PSP games; see upstream for supported GameShare setup. This is distinct from davidkalil10's fork.
+repository	https://github.com/XITRIX/ppsspp-nx2
+file	66816508	9351dbb8cc4950c204d8ddf9d962fdaab05e6ed28e2ace754d3a25d79afdaff3	launcher.nro
+github	https://github.com/XITRIX/ppsspp-nx2/releases/download/v0.1.0/PPSSPP-NX2.nro
 app	kaizhar	nro	2126.2-kaizhar3	Kaizhar	wowilookgood / Azahar team	Emulators	Unofficial Azahar 3DS emulator for Switch 2 with Vulkan, JIT and several screen layouts. Put your own decrypted games in /switch/Kaizhar/roms. First launches compile shaders; encrypted CIA files are refused.
 repository	https://github.com/wowilookgood/kaizhar
 file	34447882	33ced15bae8b53cfbaaacca011175b3c41863dd8185b12dbab896e6e967cbb31	launcher.nro
@@ -173,6 +173,10 @@ app	green-nx	nro	1.0.31pre1-switch2	Green-NX	davidkalil10 / atjike	Media	Cloud g
 repository	https://github.com/davidkalil10/green-nx_switch-2
 file	22575167	11bea13202099c530f1b4e7bc9a58300430e2de4e6b3d213af460639fe51d9c4	launcher.nro
 github	https://github.com/davidkalil10/green-nx_switch-2/releases/download/v1.0.31pre1-switch2/green-nx-switch2.nro
+app	kaireader	nro	1.3.0	KaiReader	mizuiroame	Media	Read DRM-free EPUB, PDF and comics from the SD card, network folders or an OPDS book server. Also supports RSS and Atom feeds.
+repository	https://github.com/mizuiroame/kaireader
+file	27298530	5cfe652f4a3e56e41814ffe177411cb98046c92f94953a170a45c68c6dd0987b	launcher.nro
+github	https://github.com/mizuiroame/kaireader/releases/download/v1.3.0/KaiReader.nro
 app	melonds-nx2	nro	3.0	melonDS-NX2	Clutch0011 / melonDS contributors	Emulators	Beta Nintendo DS emulator for Switch 2. Uses FreeBIOS by default and can also use your own BIOS and firmware. Supply your own DS games.
 repository	https://github.com/Clutch0011/melonDS-NX2
 file	21530150	7aa04f5fcd3e47bf7ed9c4091f3ed27fe46402b8ba42104cdc51b1ad94330d62	launcher.nro
@@ -205,10 +209,6 @@ app	bad-apple	nro	bad_apple_ounce	Bad Apple!	souldbminerr	Media	Bad Apple audiov
 repository	https://github.com/souldbminerr/bad-apple-switch
 file	59259489	8f097312ab4ebe073aa70edf6830a085255e8880bfa351befedb01321e6f9c02	launcher.nro
 github	https://github.com/souldbminerr/bad-apple-switch/releases/download/bad_apple_ounce/bad-apple-switch.nro
-app	kaireader	nro	1.3.0	KaiReader	mizuiroame	Media	Read DRM-free EPUB, PDF and comics from the SD card, network folders or an OPDS book server. Also supports RSS and Atom feeds.
-repository	https://github.com/mizuiroame/kaireader
-file	27298530	5cfe652f4a3e56e41814ffe177411cb98046c92f94953a170a45c68c6dd0987b	launcher.nro
-github	https://github.com/mizuiroame/kaireader/releases/download/v1.3.0/KaiReader.nro
 app	openrct2	nro	1.0-ounce	OpenRCT2	souldbminerr / OpenRCT2 team	Games	Switch 2 port of OpenRCT2 with mouse and gamepad controls. Requires your own RollerCoaster Tycoon data in /switch/openrct2/rct2/ (or rct1/ for RCT1). The download contains the engine, not the original game.
 repository	https://github.com/souldbminerr/OpenRCT2-Switch
 file	34373336	9c129e383c5f48186ca46a10e7ed1c221e4057b8e4943bff01a8a2d18a7782f4	launcher.nro
@@ -229,6 +229,10 @@ app	devilutionx	nro	Switch-2-port	DevilutionX	Cerebral-Context / DevilutionX con
 repository	https://github.com/Cerebral-Context/DevilutionX
 file	33746527	a359e948c6940bec70bc6b619bedf5e676717093aaa07dee5af64adf24f397ff	launcher.nro
 github	https://github.com/Cerebral-Context/DevilutionX/releases/download/Switch-2-port/devilutionx.nro
+app	kairadio	nro	1.7.0	KaiRadio	mizuiroame	Media	Listen to internet radio and podcasts on Switch 2 under kaiHEN. Browse stations by country or genre, search by name and save favourites. Requires an internet connection.
+repository	https://github.com/mizuiroame/kairadio
+file	22049107	c0945c76b63e65b82203abd0e387fd9f2a25ec252c23cf7330866327634c7534	launcher.nro
+github	https://github.com/mizuiroame/kairadio/releases/download/v1.7.0/KaiRadio.nro
 app	nces	nro	release	Nic Cage Eats Stuff	PennyLoafer / Cart1416	Games	Switch 2 port of Nic Cage Eats Stuff. A small arcade homebrew game published as a standalone NRO.
 repository	https://github.com/PennyLoafer5/nces-switch2
 file	22086845	92325e17e71faa6d8f74a9e941c0b82b19118b31d0024c2131ebd3ec6b8fa384	launcher.nro
@@ -253,10 +257,6 @@ app	internal-speakers	nro	1.0.0-ounce	Force Internal Speakers	souldbminerr / pau
 repository	https://github.com/souldbminerr/switch_internal_speakers_nro
 file	364711	4c2c1eab0f6114122a5216938ff027d70c7e27ded3ab728b35317ba09d1d9bff	launcher.nro
 github	https://github.com/souldbminerr/switch_internal_speakers_nro/releases/download/v1.0.0-ounce/switch_internal_speakers_nro.nro
-app	kairadio	nro	1.7.0	KaiRadio	mizuiroame	Media	Listen to internet radio and podcasts on Switch 2 under kaiHEN. Browse stations by country or genre, search by name and save favourites. Requires an internet connection.
-repository	https://github.com/mizuiroame/kairadio
-file	22049107	c0945c76b63e65b82203abd0e387fd9f2a25ec252c23cf7330866327634c7534	launcher.nro
-github	https://github.com/mizuiroame/kairadio/releases/download/v1.7.0/KaiRadio.nro
 app	wiliwili-plus	nro	1.6.3	wiliwili-plus	thedavidweng / wiliwili contributors	Media	Bilibili video client for Switch 2 with danmaku, playback settings and multiple CDN options. Requires kaiHEN and an internet connection.
 repository	https://github.com/thedavidweng/wiliwili-plus
 file	42032383	4170ab02530cdf7bc9869d04bc6e7c403af91431c119525eb839fdc3dd9eb157	launcher.nro
