@@ -70,10 +70,10 @@ app	nx-torrent-player	nro	0.6.0	NX Torrent Player	shodowlo	Media	Native media pl
 repository	https://github.com/shodowlo/NX-torrent-player
 file	43724259	88ebc6e64373d5017d2f29ae04b44caca1dd8fbebe0fb7c0b806769735c9456c	launcher.nro
 github	https://github.com/shodowlo/NX-torrent-player/releases/download/v0.6.0/NX2-torrent-player.nro
-app	ouncemtp	nro	1.0.0	OunceMTP	venustrikes	Tools	USB MTP file transfer between a PC and the Switch 2 SD card. Connect a USB data cable and use an MTP-capable file manager on the PC. No network connection is required.
+app	ouncemtp	nro	1.1.0	OunceMTP	venustrikes	Tools	USB MTP file transfer between a PC and the Switch 2 SD card. Connect a USB data cable and use an MTP-capable file manager on the PC. No network connection is required.
 repository	https://github.com/venustrikes/ouncemtp
-file	485320	7b4ffab4396f6d94f9832f8301ccf3dff5fdf20ae3f8c0ff6e91a04a58acab17	launcher.nro
-github	https://github.com/venustrikes/ouncemtp/releases/download/v1.0.0/ouncemtp.nro
+file	489416	924301187a8a6adc129cc1401cc440077cd35d036453a418bc46639260c596d8	launcher.nro
+github	https://github.com/venustrikes/ouncemtp/releases/download/v1.1.0/ouncemtp.nro
 app	brewstore	nro	1.6.2	Brewstore	HerXayah	Tools	Homebrew catalog and downloader for Switch 2. Requires the upstream hbmenu/brewloader setup. This download installs brewstore.nro only; follow the repository instructions for the remaining setup.
 repository	https://github.com/HerXayah/brewstore
 file	1056064	5dd1ea77f42211d5de214054be1570d9705b915a4e136cce1400f69098f658f2	launcher.nro
