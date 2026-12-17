@@ -168,6 +168,10 @@ app	dekopon	nro	0.9.1	Dekopon for Switch 2	Olmectron / Dekopon contributors	Emul
 repository	https://github.com/Olmectron/dekopon
 file	32831532	7828ce82d466ade272260f1351dd7a9f82e64e9e51f409782280e73c413ced9c	launcher.nro
 github	https://github.com/Olmectron/dekopon/releases/download/v0.9.1/dekopon.nro
+app	kailocale	nro	0.1.1	KaiLocale	thedavidweng	Tools	Change the Switch 2 system language from homebrew. Lists languages reported by the console and works offline. Tested upstream on firmware 23.0.1 with kaiHEN.
+repository	https://github.com/thedavidweng/kailocale
+file	2938427	5d1c92bed97978d747e80b3f3714b8788e3fbc5333bcbb174d0dd5b2a0f93983	launcher.nro
+github	https://github.com/thedavidweng/kailocale/releases/download/v0.1.1/KaiLocale.nro
 app	nhse	nro	4.2.0	NHSE	sh00kapic / NHSE contributors	Tools	Animal Crossing: New Horizons save editor for Switch 2. Close the game before editing; saves are backed up when opened and written when you confirm Save. Includes console and SD save editing; some desktop features are unavailable.
 repository	https://github.com/sh00kapic/nhse
 file	9690681	06325e61cf5753e972f8126dbaaaaff10c1db0f1ffcf37d9d8b6fa3213320b1d	launcher.nro
@@ -176,10 +180,6 @@ app	sshd	nro	1.0.0	sshd for Switch 2	shubshub	Tools	SSH and SFTP server for Swit
 repository	https://github.com/shubshub/sshd-switch2
 file	788677	68f79a261dfdb3f1c1c0306f1a1b8b2e304596273ad7a9376aee3b55ee984677	launcher.nro
 github	https://github.com/shubshub/sshd-switch2/releases/download/v1.0.0/sshd.nro
-app	kailocale	nro	0.1.1	KaiLocale	thedavidweng	Tools	Change the Switch 2 system language from homebrew. Lists languages reported by the console and works offline. Tested upstream on firmware 23.0.1 with kaiHEN.
-repository	https://github.com/thedavidweng/kailocale
-file	2938427	5d1c92bed97978d747e80b3f3714b8788e3fbc5333bcbb174d0dd5b2a0f93983	launcher.nro
-github	https://github.com/thedavidweng/kailocale/releases/download/v0.1.1/KaiLocale.nro
 app	nxgallery	nro	2.0.0-switch2-1	NXGallery	iUltimateLP / wowilookgood	Media	View console captures and transfer them to a browser over your local network.
 repository	https://github.com/wowilookgood/NXGallery
 file	20421866	86574515d2a5d61cbbb44411503ac888a2725375d9d864c8f0cec0efd3e9e0a2	launcher.nro
@@ -272,6 +272,10 @@ app	switch2iptv	nro	1.0.8	Switch2 IPTV	davidkalil10	Media	Watch TV from your own
 repository	https://github.com/davidkalil10/switch2iptv
 file	47106853	70b76e5a8f8c9df425936c5a8d3d6b9ade049863398b5fd2ac2d52810957074b	launcher.nro
 github	https://github.com/davidkalil10/switch2iptv/releases/download/v1.0.8/IptvPlayerSwitch-switch2.nro
+app	wiliwili-plus	nro	1.6.3	wiliwili-plus	thedavidweng / wiliwili contributors	Media	Bilibili video client for Switch 2 with danmaku, playback settings and multiple CDN options. Requires kaiHEN and an internet connection.
+repository	https://github.com/thedavidweng/wiliwili-plus
+file	42032383	4170ab02530cdf7bc9869d04bc6e7c403af91431c119525eb839fdc3dd9eb157	launcher.nro
+github	https://github.com/thedavidweng/wiliwili-plus/releases/download/v1.6.3/wiliwili-plus.nro
 app	chocolate-doom	nro	20261114	Chocolate Doom	kurumuz / Chocolate Doom contributors	Games	Play classic Doom with the Chocolate Doom engine on Switch 2. Put your own Doom IWAD and the configuration files from the release next to the installed NRO.
 repository	https://github.com/kurumuz/chocolate-doom-nx
 file	19391430	fead81ce9a3c6303f874453c6e402a62a350c9b42a9b5a3384b3fbfb56310108	launcher.nro
@@ -294,10 +298,6 @@ repository	https://github.com/misshexa66/SRB2-Ounce
 file	24565747	bbcd44c86fa91d7844bb415d2b2353e724f0e9736964fbc6fecf0fae8ff028ec	launcher.nro
 zip	181136482	019885900eb5429f29c6607df1b52dc5885e6fe064a4563079bef0c763977982	switch/srb2-ounce/srb2-ounce.nro
 github	https://github.com/misshexa66/SRB2-Ounce/releases/download/v2.2.15/SRB2-v2215-Ounce.zip
-app	wiliwili-plus	nro	1.6.3	wiliwili-plus	thedavidweng / wiliwili contributors	Media	Bilibili video client for Switch 2 with danmaku, playback settings and multiple CDN options. Requires kaiHEN and an internet connection.
-repository	https://github.com/thedavidweng/wiliwili-plus
-file	42032383	4170ab02530cdf7bc9869d04bc6e7c403af91431c119525eb839fdc3dd9eb157	launcher.nro
-github	https://github.com/thedavidweng/wiliwili-plus/releases/download/v1.6.3/wiliwili-plus.nro
 app	melonds	nro-zip	0.8.3-s2-test.1	melonDS (ac1dburnz)	ac1dburnz	Emulators	Experimental Nintendo DS emulator with an interpreter core. Includes the ROM database and open-source BIOS replacements. Supply your own games.
 repository	https://github.com/ac1dburnz/melonDS-switch2
 file	18606615	a345f29e8ac4266e202d83bb85fad17394a9bc19b27b2386d56fa2e64ec9d97f	launcher.nro
