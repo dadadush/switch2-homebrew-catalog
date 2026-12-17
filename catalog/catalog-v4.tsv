@@ -58,10 +58,10 @@ app	chromium-nx	nro	0.2.0	Chromium NX (Switch 2)	shodowlo	Tools	Chromium browser
 repository	https://github.com/shodowlo/chromium-nx
 file	39704030	68652106987d72abd3423b43fff5e4d5f1499ff167e8197c178559e49f0aeab2	launcher.nro
 github	https://github.com/shodowlo/chromium-nx/releases/download/v0.2.0/chromium-nx2.nro
-app	yataidon	nro-zip	2026.12.15.235738	YataiDON	Yonokid	Games	Taiko-style rhythm game and TJA chart player. Supply your own songs and charts.
+app	yataidon	nro-zip	2026.12.16.234142	YataiDON	Yonokid	Games	Taiko-style rhythm game and TJA chart player. Supply your own songs and charts.
 repository	https://github.com/Yonokid/YataiDON
-file	42660494	04a168b29118a1795205387586f0de8b3a99b84df600ff9ae0e14c6da4782c90	launcher.nro
-zip	24762672	e3ad59b457ac841f067ad4f17c78e861d4372ad37b6f5e1adfc9e97021f72c2e	switch/YataiDON/YataiDON.nro
+file	42787470	0dde9844f626f0e103559912f22c9919cf9f3733ce91614cd14163daffe97d57	launcher.nro
+zip	24832374	1a294c4b2c2bcd16019458f1b079c069f6e65fc2c78154f95ec0e7afd0823f35	switch/YataiDON/YataiDON.nro
 github	https://github.com/Yonokid/YataiDON/releases/download/latest/YataiDON-Switch2.zip
 app	blacklist-tool	nro	1.1.0	blacklist-tool	s8n	Tools	System utility to inspect or modify the Switch 2 FunctionBlackList. Write operations persist across reboots and may affect Nintendo service access. Follow the upstream instructions. This is the latest release with a published Switch 2 NRO.
 repository	https://github.com/s8n/blacklist-tool
@@ -285,6 +285,10 @@ repository	https://github.com/NoelleTGS/ounsu
 file	177836945	3fae5befe494f20b3049a3cda2afee555b87438346d50c3aff79a42f2132a94d	launcher.nro
 zip	186145460	f8ee9fdbb015dd516141382b25f6dd3a2d82c26119f6a92f2156b55eec169f8d	switch/ounsu/ounsu.nro
 github	https://github.com/NoelleTGS/ounsu/releases/download/2026.1117.0/ounsu-2026.1117.0.zip
+app	punktfunk	nro	0.1.0	PunktFunk	d0vere / punktfunk contributors	Media	Stream PC games to Switch 2 over your home network. Requires the punktfunk host on your PC, kaiHEN and full application memory. Handheld mode is recommended by the port author; pair with the PIN shown by your host.
+repository	https://github.com/d0vere/punktfunk-client-switch2
+file	41140096	7f8a533dd07cdd7a338cd0b1612982ccb4819d03cee1c7664349a030b2c28457	launcher.nro
+github	https://github.com/d0vere/punktfunk-client-switch2/releases/download/v0.1.0/punktfunk-switch2.nro
 app	srb2-ounce	nro-zip	2.2.15	Sonic Robo Blast 2	misshexa66	Games	3D Sonic fan game for Switch 2. Includes the game data and character models.
 repository	https://github.com/misshexa66/SRB2-Ounce
 file	24565747	bbcd44c86fa91d7844bb415d2b2353e724f0e9736964fbc6fecf0fae8ff028ec	launcher.nro
@@ -307,10 +311,6 @@ app	pkforge	nro	0.7.5	PKForge (Switch 2)	sh00kapic / PKForge contributors	Tools	
 repository	https://github.com/sh00kapic/PKForge-Switch2
 file	69384189	e72bb8e80dc16ee517e7a4c58b5079264d2a8a37c1e8075f9cdc95f5de29357c	launcher.nro
 github	https://github.com/sh00kapic/PKForge-Switch2/releases/download/v0.7.5/PKForge-2D.nro
-app	punktfunk	nro	0.1.0	PunktFunk	d0vere / punktfunk contributors	Media	Stream PC games to Switch 2 over your home network. Requires the punktfunk host on your PC, kaiHEN and full application memory. Handheld mode is recommended by the port author; pair with the PIN shown by your host.
-repository	https://github.com/d0vere/punktfunk-client-switch2
-file	41140096	7f8a533dd07cdd7a338cd0b1612982ccb4819d03cee1c7664349a030b2c28457	launcher.nro
-github	https://github.com/d0vere/punktfunk-client-switch2/releases/download/v0.1.0/punktfunk-switch2.nro
 app	smw	nro-zip	2.0.0-oz5	Super Mario War	HunterMario	Games	Multiplayer platform battle game. Includes game data, maps and music.
 repository	https://github.com/HunterMario/supermariowar-oz
 file	21280825	be4c31caa3d4e48962302ac48157991e1d513750d1df658890f0fb4909b562fe	launcher.nro
