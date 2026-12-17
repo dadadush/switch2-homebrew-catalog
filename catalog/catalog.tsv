@@ -62,14 +62,14 @@ app	cheeky-nands	nro	0.2	Cheeky NANDs	s8n	Tools	Back up storage partitions from 
 repository	https://github.com/s8n/cheeky-nands
 file	465093	2678c16289142725fbe35cb6420227fca56d9917a1d819ab93e22927b5ae9587	launcher.nro
 github	https://github.com/s8n/cheeky-nands/releases/download/v0.2/cheeky-nands-switch2.nro
-app	nx-torrent-player	nro	0.6.0	NX Torrent Player	shodowlo	Media	Native media player for Switch 2 with Stremio-style streaming features. This entry uses the dedicated NX2 binary; an internet connection and upstream setup may be required.
-repository	https://github.com/shodowlo/NX-torrent-player
-file	43724259	88ebc6e64373d5017d2f29ae04b44caca1dd8fbebe0fb7c0b806769735c9456c	launcher.nro
-github	https://github.com/shodowlo/NX-torrent-player/releases/download/v0.6.0/NX2-torrent-player.nro
 app	kaidump	nro	1.1.1	KaiDump	BlafKing	Tools	Export your installed games, updates, DLC, ExeFS and RomFS to SD, FTP or USB. Requires kaiHEN 20261117b or newer and sufficient storage. Experimental; read the repository requirements before use.
 repository	https://github.com/BlafKing/KaiDump
 file	19840553	262a9d38cf2ac8ffc7e4ac79058685c9875fc46223d3a87e31ca4fba832036b0	launcher.nro
 github	https://github.com/BlafKing/KaiDump/releases/download/1.1.1/KaiDump.nro
+app	nx-torrent-player	nro	0.6.0	NX Torrent Player	shodowlo	Media	Native media player for Switch 2 with Stremio-style streaming features. This entry uses the dedicated NX2 binary; an internet connection and upstream setup may be required.
+repository	https://github.com/shodowlo/NX-torrent-player
+file	43724259	88ebc6e64373d5017d2f29ae04b44caca1dd8fbebe0fb7c0b806769735c9456c	launcher.nro
+github	https://github.com/shodowlo/NX-torrent-player/releases/download/v0.6.0/NX2-torrent-player.nro
 app	ouncemtp	nro	1.0.0	OunceMTP	venustrikes	Tools	USB MTP file transfer between a PC and the Switch 2 SD card. Connect a USB data cable and use an MTP-capable file manager on the PC. No network connection is required.
 repository	https://github.com/venustrikes/ouncemtp
 file	485320	7b4ffab4396f6d94f9832f8301ccf3dff5fdf20ae3f8c0ff6e91a04a58acab17	launcher.nro
