@@ -45,10 +45,10 @@ app	dolphin	nro	1.2.5	Dolphin	NaGaa95 / Dolphin team	Emulators	GameCube and Wii 
 repository	https://github.com/NaGaa95/dolphin-nx
 file	92400744	756b648f72b033b2f845b876ee6651754ad8a38302681031520db00c750e8a60	launcher.nro
 github	https://github.com/NaGaa95/dolphin-nx/releases/download/1.2.5/dolphin-nx2.nro
-app	vita3k-nx2	nro	1.5.1	Vita3K-nx2	NaGaa95 / Vita3K contributors	Emulators	PlayStation Vita emulator for Switch 2 with Vulkan and GameShare. Use full application memory and supply your own firmware, fonts, games and licenses.
+app	vita3k-nx2	nro	1.5.2	Vita3K-nx2	NaGaa95 / Vita3K contributors	Emulators	PlayStation Vita emulator for Switch 2 with Vulkan and GameShare. Use full application memory and supply your own firmware, fonts, games and licenses.
 repository	https://github.com/NaGaa95/Vita3K-nx
-file	89173616	b9ff77363f11ebe8aeef47a6442a1be4b295dc5fe081b4b7250d999ecfeb8a60	launcher.nro
-github	https://github.com/NaGaa95/Vita3K-nx/releases/download/1.5.1/Vita3K-NX2.nro
+file	90418688	80a6091dc1e39ca9cd70550c9a9d6c1cc6e1cbb8850f90d8f12cbc605666241c	launcher.nro
+github	https://github.com/NaGaa95/Vita3K-nx/releases/download/1.5.2/Vita3K-NX2.nro
 app	gmca	nro-zip	1.5.0	GMCA	thcolin	Media	Gamepad Media Center Aggregator. Browse and play media with a controller. The Switch 2 build is in beta.
 repository	https://github.com/thcolin/gamepad-media-center-aggregator
 file	49144265	0dc61b231450aab1093b5f62f0f35cc32e772ba7ff369083175664f6d194893c	launcher.nro

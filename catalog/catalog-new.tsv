@@ -41,10 +41,10 @@ app	dolphin	nro	1.2.5	Dolphin	NaGaa95 / Dolphin team	Emulators	GameCube and Wii 
 repository	https://github.com/NaGaa95/dolphin-nx
 file	92400744	756b648f72b033b2f845b876ee6651754ad8a38302681031520db00c750e8a60	launcher.nro
 github	https://github.com/NaGaa95/dolphin-nx/releases/download/1.2.5/dolphin-nx2.nro
-app	vita3k-nx2	nro	1.5.1	Vita3K-nx2	NaGaa95 / Vita3K contributors	Emulators	PlayStation Vita emulator for Switch 2 with Vulkan and GameShare. Use full application memory and supply your own firmware, fonts, games and licenses.
+app	vita3k-nx2	nro	1.5.2	Vita3K-nx2	NaGaa95 / Vita3K contributors	Emulators	PlayStation Vita emulator for Switch 2 with Vulkan and GameShare. Use full application memory and supply your own firmware, fonts, games and licenses.
 repository	https://github.com/NaGaa95/Vita3K-nx
-file	89173616	b9ff77363f11ebe8aeef47a6442a1be4b295dc5fe081b4b7250d999ecfeb8a60	launcher.nro
-github	https://github.com/NaGaa95/Vita3K-nx/releases/download/1.5.1/Vita3K-NX2.nro
+file	90418688	80a6091dc1e39ca9cd70550c9a9d6c1cc6e1cbb8850f90d8f12cbc605666241c	launcher.nro
+github	https://github.com/NaGaa95/Vita3K-nx/releases/download/1.5.2/Vita3K-NX2.nro
 app	chromium-nx	nro	0.2.0	Chromium NX (Switch 2)	shodowlo	Tools	Chromium browser for Switch 2 under kaiHEN. The first launch downloads a Chromium image of about 411 MiB. If it fails to start after installing through Cheese, use the manual path /switch/chromium-nx/chromium-nx2.nro.
 repository	https://github.com/shodowlo/chromium-nx
 file	39704030	68652106987d72abd3423b43fff5e4d5f1499ff167e8197c178559e49f0aeab2	launcher.nro
