@@ -184,10 +184,10 @@ app	nxgallery	nro	2.0.0-switch2-1	NXGallery	iUltimateLP / wowilookgood	Media	Vie
 repository	https://github.com/wowilookgood/NXGallery
 file	20421866	86574515d2a5d61cbbb44411503ac888a2725375d9d864c8f0cec0efd3e9e0a2	launcher.nro
 github	https://github.com/wowilookgood/NXGallery/releases/download/2.0.0-switch2-1/NXGallery-hen.nro
-app	ouncecord	nro	0.2-beta	OunceCord	nyathea	Media	Experimental third-party Discord client for Switch 2 under kaiHEN. Supports sign-in with 2FA, messages, reactions and console capture sharing. Requires a Discord account and network access. Upstream warns that third-party clients conflict with Discord's terms and may put accounts at risk.
+app	ouncecord	nro	0.2.1-beta	OunceCord	nyathea	Media	Experimental third-party Discord client for Switch 2 under kaiHEN. Supports sign-in with 2FA, messages, reactions and console capture sharing. Requires a Discord account and network access. Upstream warns that third-party clients conflict with Discord's terms and may put accounts at risk.
 repository	https://github.com/nyathea/OunceCord
-file	29577330	e1250043b893e22549cd069ab9e4c082f62baab9a9d3e93005e30864c0c94043	launcher.nro
-github	https://github.com/nyathea/OunceCord/releases/download/v0.2-beta/OunceCord.nro
+file	29593714	6c95b3f3bb23348e5927738ca5026f5c40b85ee3032b575ea83bc2103e0f5836	launcher.nro
+github	https://github.com/nyathea/OunceCord/releases/download/v0.2.1-beta/OunceCord.nro
 app	90dns-tester	nro	1.0.5-Ounce	90DNS Tester	souldbminerr / 90DNS Tester contributors	Tools	Run DNS checks on Switch 2 to inspect Nintendo domain blocking. Displays test results; it does not change your console network settings.
 repository	https://github.com/souldbminerr/90DNS-Tester
 file	444366	a33cd6925822b5b890a1a7366ad2e433dd49e240508cd82f8f726465fad83316	launcher.nro
