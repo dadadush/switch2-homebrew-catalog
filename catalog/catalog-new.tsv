@@ -85,6 +85,10 @@ app	sw2transfer	nro	2.2.2	SW2Transfer	Rodpad	Tools	Multi-connection file transfe
 repository	https://github.com/Rodpad/SW2Transfer
 file	22361205	970a3f876fc17b45c1164e82679a635225f2fc49ded02c2fa967c531de51d1c8	launcher.nro
 github	https://github.com/Rodpad/SW2Transfer/releases/download/v2.2.2/sw2transfer.nro
+app	super-moonlight-nx2	nro	1.0.0	Super Moonlight NX2	davidkalil10 / Azkali	Media	Stream PC games from Sunshine over LAN or the built-in Tailscale tunnel. Requires a Sunshine host and kaiHEN 20261114c or newer. Select H.264 in Settings before streaming; the release notes report an AV1 startup issue.
+repository	https://github.com/davidkalil10/super-moonlight-nx2
+file	13822737	732efef01dae852adfffe2dfee9f027deaa38f2a3167501b1ca53654aef98328	launcher.nro
+github	https://github.com/davidkalil10/super-moonlight-nx2/releases/download/v1.0.0/super-moonlight-nx2.nro
 app	sw2nes	nro	2.18.2	SW2NES	Rodpad	Emulators	Play your local NES and Famicom games on Switch 2. Includes save states and on-screen playback settings.
 repository	https://github.com/Rodpad/SW2NES
 file	44150862	aa8b23f63d2b52524412ff37845005eb2fcfda7c67e528798c3685e584a9d429	launcher.nro
@@ -93,10 +97,6 @@ app	akira	nro	1.0.9	Akira	Chiaki-ng contributors	Media	Stream from your own Play
 repository	https://github.com/chiaki-ng/akira-ounce
 file	23479012	0072adb5060f145304b8aa74123a09447e36f07e57cdfb0ed7ccdfde7beb1f27	launcher.nro
 github	https://github.com/chiaki-ng/akira-ounce/releases/download/v1.0.9/akira.nro
-app	super-moonlight-nx2	nro	1.0.0	Super Moonlight NX2	davidkalil10 / Azkali	Media	Stream PC games from Sunshine over LAN or the built-in Tailscale tunnel. Requires a Sunshine host and kaiHEN 20261114c or newer. Select H.264 in Settings before streaming; the release notes report an AV1 startup issue.
-repository	https://github.com/davidkalil10/super-moonlight-nx2
-file	13822737	732efef01dae852adfffe2dfee9f027deaa38f2a3167501b1ca53654aef98328	launcher.nro
-github	https://github.com/davidkalil10/super-moonlight-nx2/releases/download/v1.0.0/super-moonlight-nx2.nro
 app	jksv-ns2	nro	1.0.2	JKSV-NS2	Aster145 / J-D-K (JK)	Tools	Save manager port for Switch 2 under kaiHEN. Back up and restore saves; backups are stored in /JKSV/. Close games before restoring. The interface defaults to Simplified Chinese; English and Japanese are available in Settings after restarting.
 repository	https://github.com/Aster145/JKSV-NS2
 file	20666727	0ecc78915df63cefba0229102e7b378d1fefcbcfe424345125e2998553ca317c	launcher.nro
@@ -161,10 +161,10 @@ app	nxgallery	nro	2.0.0-switch2-1	NXGallery	iUltimateLP / wowilookgood	Media	Vie
 repository	https://github.com/wowilookgood/NXGallery
 file	20421866	86574515d2a5d61cbbb44411503ac888a2725375d9d864c8f0cec0efd3e9e0a2	launcher.nro
 github	https://github.com/wowilookgood/NXGallery/releases/download/2.0.0-switch2-1/NXGallery-hen.nro
-app	ouncecord	nro	0.2.1-beta	OunceCord	nyathea	Media	Experimental third-party Discord client for Switch 2 under kaiHEN. Supports sign-in with 2FA, messages, reactions and console capture sharing. Requires a Discord account and network access. Upstream warns that third-party clients conflict with Discord's terms and may put accounts at risk.
+app	ouncecord	nro	0.3-beta	OunceCord	nyathea	Media	Experimental third-party Discord client for Switch 2 under kaiHEN. Supports sign-in with 2FA, messages, reactions and console capture sharing. Requires a Discord account and network access. Upstream warns that third-party clients conflict with Discord's terms and may put accounts at risk.
 repository	https://github.com/nyathea/OunceCord
-file	29593714	6c95b3f3bb23348e5927738ca5026f5c40b85ee3032b575ea83bc2103e0f5836	launcher.nro
-github	https://github.com/nyathea/OunceCord/releases/download/v0.2.1-beta/OunceCord.nro
+file	44789874	8dd88ec8b62cc9915b9fc01c622963a657a51c468f4a25fb514566a99035a241	launcher.nro
+github	https://github.com/nyathea/OunceCord/releases/download/v0.3-beta/OunceCord.nro
 app	90dns-tester	nro	1.0.5-Ounce	90DNS Tester	souldbminerr / 90DNS Tester contributors	Tools	Run DNS checks on Switch 2 to inspect Nintendo domain blocking. Displays test results; it does not change your console network settings.
 repository	https://github.com/souldbminerr/90DNS-Tester
 file	444366	a33cd6925822b5b890a1a7366ad2e433dd49e240508cd82f8f726465fad83316	launcher.nro
