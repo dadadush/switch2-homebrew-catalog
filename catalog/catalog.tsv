@@ -90,10 +90,10 @@ app	sw2nes	nro	2.18.2	SW2NES	Rodpad	Emulators	Play your local NES and Famicom ga
 repository	https://github.com/Rodpad/SW2NES
 file	44150862	aa8b23f63d2b52524412ff37845005eb2fcfda7c67e528798c3685e584a9d429	launcher.nro
 github	https://github.com/Rodpad/SW2NES/releases/download/v2.18.2/sw2nes.nro
-app	akira	nro	1.0.9	Akira	Chiaki-ng contributors	Media	Stream from your own PlayStation over Remote Play.
+app	akira	nro	1.1.0	Akira	Chiaki-ng contributors	Media	Stream from your own PlayStation over Remote Play.
 repository	https://github.com/chiaki-ng/akira-ounce
-file	23479012	0072adb5060f145304b8aa74123a09447e36f07e57cdfb0ed7ccdfde7beb1f27	launcher.nro
-github	https://github.com/chiaki-ng/akira-ounce/releases/download/v1.0.9/akira.nro
+file	23307348	f68011bf74f9be5054deb4d7bc8882af4048a61eae7895526b8d4c2a955c3ce2	launcher.nro
+github	https://github.com/chiaki-ng/akira-ounce/releases/download/v1.1.0/akira.nro
 app	jksv-ns2	nro	1.0.2	JKSV-NS2	Aster145 / J-D-K (JK)	Tools	Save manager port for Switch 2 under kaiHEN. Back up and restore saves; backups are stored in /JKSV/. Close games before restoring. The interface defaults to Simplified Chinese; English and Japanese are available in Settings after restarting.
 repository	https://github.com/Aster145/JKSV-NS2
 file	20666727	0ecc78915df63cefba0229102e7b378d1fefcbcfe424345125e2998553ca317c	launcher.nro
