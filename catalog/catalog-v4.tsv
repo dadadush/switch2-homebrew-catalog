@@ -108,6 +108,10 @@ repository	https://github.com/cainan-c/reset-launch-version
 file	1904323	e7daac825161b6a17fe1b4d1a489e7a1580a239051db2658ee84ba931aae62f3	launcher.nro
 zip	961135	da6a82226f22375a7589b5d356f81a03d2d0d1c58926c4b87bb9e62974cecdf6	switch/reset-launch-version.nro
 github	https://github.com/cainan-c/reset-launch-version/releases/download/latest/dist.zip
+app	akira	nro	1.1.0	Akira	Chiaki-ng contributors	Media	Stream from your own PlayStation over Remote Play.
+repository	https://github.com/chiaki-ng/akira-ounce
+file	23307348	f68011bf74f9be5054deb4d7bc8882af4048a61eae7895526b8d4c2a955c3ce2	launcher.nro
+github	https://github.com/chiaki-ng/akira-ounce/releases/download/v1.1.0/akira.nro
 app	jksv-ns2	nro	1.0.2	JKSV-NS2	Aster145 / J-D-K (JK)	Tools	Save manager port for Switch 2 under kaiHEN. Back up and restore saves; backups are stored in /JKSV/. Close games before restoring. The interface defaults to Simplified Chinese; English and Japanese are available in Settings after restarting.
 repository	https://github.com/Aster145/JKSV-NS2
 file	20666727	0ecc78915df63cefba0229102e7b378d1fefcbcfe424345125e2998553ca317c	launcher.nro
@@ -120,10 +124,6 @@ app	sw2nes	nro	2.18.2	SW2NES	Rodpad	Emulators	Play your local NES and Famicom ga
 repository	https://github.com/Rodpad/SW2NES
 file	44150862	aa8b23f63d2b52524412ff37845005eb2fcfda7c67e528798c3685e584a9d429	launcher.nro
 github	https://github.com/Rodpad/SW2NES/releases/download/v2.18.2/sw2nes.nro
-app	akira	nro	1.1.0	Akira	Chiaki-ng contributors	Media	Stream from your own PlayStation over Remote Play.
-repository	https://github.com/chiaki-ng/akira-ounce
-file	23307348	f68011bf74f9be5054deb4d7bc8882af4048a61eae7895526b8d4c2a955c3ce2	launcher.nro
-github	https://github.com/chiaki-ng/akira-ounce/releases/download/v1.1.0/akira.nro
 app	ppsspp-xitrix	nro	0.1.0	PPSSPP (XITRIX GameShare)	XITRIX / PPSSPP contributors	Emulators	Separate PPSSPP port for Switch 2 under kaiHEN. Includes experimental GameShare for local multiplayer with a second, unmodified Switch. Supply your own PSP games; see upstream for supported GameShare setup. This is distinct from davidkalil10's fork.
 repository	https://github.com/XITRIX/ppsspp-nx2
 file	66816508	9351dbb8cc4950c204d8ddf9d962fdaab05e6ed28e2ace754d3a25d79afdaff3	launcher.nro
