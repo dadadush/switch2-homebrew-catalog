@@ -58,19 +58,19 @@ app	chromium-nx	nro	0.2.0	Chromium NX (Switch 2)	shodowlo	Tools	Chromium browser
 repository	https://github.com/shodowlo/chromium-nx
 file	39704030	68652106987d72abd3423b43fff5e4d5f1499ff167e8197c178559e49f0aeab2	launcher.nro
 github	https://github.com/shodowlo/chromium-nx/releases/download/v0.2.0/chromium-nx2.nro
-app	yataidon	nro-zip	2026.12.24.221757	YataiDON	Yonokid	Games	Taiko-style rhythm game and TJA chart player. Supply your own songs and charts.
+app	yataidon	nro-zip	2026.12.25.181702	YataiDON	Yonokid	Games	Taiko-style rhythm game and TJA chart player. Supply your own songs and charts.
 repository	https://github.com/Yonokid/YataiDON
-file	42971790	95d749f329652a45153620ea05c754b5f681642f66cf1fb652d321ea7dfa578b	launcher.nro
-zip	24920560	6256895f417c903ddcdd04c2f2488f0452209ae07f39dabad545286c266bd0a9	switch/YataiDON/YataiDON.nro
+file	42971790	26af1730f07fc983dbd45426a20b629b8c9b5a1d1d61cef0d611e0cf8d189e28	launcher.nro
+zip	24923337	ddbf847a9e7177e267bad9ccfd8d788afb8d3747891c5c181dcd17563b962562	switch/YataiDON/YataiDON.nro
 github	https://github.com/Yonokid/YataiDON/releases/download/latest/YataiDON-Switch2.zip
 app	blacklist-tool	nro	1.1.0	blacklist-tool	s8n	Tools	System utility to inspect or modify the Switch 2 FunctionBlackList. Write operations persist across reboots and may affect Nintendo service access. Follow the upstream instructions. This is the latest release with a published Switch 2 NRO.
 repository	https://github.com/s8n/blacklist-tool
 file	477381	4f49a482668fa2560188c4cb409534e9c802a3e273d2e9a4fc057966f3b7d381	launcher.nro
 github	https://github.com/s8n/blacklist-tool/releases/download/v1.1.0/blacklist-tool-switch2.nro
-app	n-launcher	nro	0.0.49	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
+app	n-launcher	nro	0.0.52	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
 repository	https://github.com/davidkalil10/n-launcher
-file	21193927	0659aee293d3b2c665872a098904f716309e1a9375cd6335c8088068876d194b	launcher.nro
-github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.49/n-launcher.nro
+file	23553223	a46234a77247008427859a690aa340d076ff5e9e7df9c7d5bf870151d20b0b44	launcher.nro
+github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.52/n-launcher.nro
 app	game-vault	nro	0.4.5	Game Vault	flex36ty / Game Vault contributors	Tools	Game and save backup, restore and file transfer utility for Switch 2. Requires the separately installed compatible kaiHEN fsipc-v1 runtime and SD helpers. This download updates only the app; follow the upstream runtime guide. Full backup/restore verification is still pending upstream.
 repository	https://github.com/flex36ty/switch2-gamevault
 file	2289863	d52106c5881a298ad72c2a8e5b62d7a0259204d19d3a8ddcaceedb58c66f2f43	launcher.nro
@@ -200,10 +200,10 @@ app	kaireader	nro	1.3.0	KaiReader	mizuiroame	Media	Read DRM-free EPUB, PDF and c
 repository	https://github.com/mizuiroame/kaireader
 file	27298530	5cfe652f4a3e56e41814ffe177411cb98046c92f94953a170a45c68c6dd0987b	launcher.nro
 github	https://github.com/mizuiroame/kaireader/releases/download/v1.3.0/KaiReader.nro
-app	melonds-nx2	nro	3.0	melonDS-NX2	Clutch0011 / melonDS contributors	Emulators	Beta Nintendo DS emulator for Switch 2. Uses FreeBIOS by default and can also use your own BIOS and firmware. Supply your own DS games.
+app	melonds-nx2	nro	4.0	melonDS-NX2	Clutch0011 / melonDS contributors	Emulators	Beta Nintendo DS emulator for Switch 2. Uses FreeBIOS by default and can also use your own BIOS and firmware. Supply your own DS games.
 repository	https://github.com/Clutch0011/melonDS-NX2
-file	21530150	7aa04f5fcd3e47bf7ed9c4091f3ed27fe46402b8ba42104cdc51b1ad94330d62	launcher.nro
-github	https://github.com/Clutch0011/melonDS-NX2/releases/download/v3.0/melonDS-NX2.nro
+file	21603878	8c30236bebc2c4c6b06a18bc8941ddd13c2b90f20c3013f63c2d82ec569fd592	launcher.nro
+github	https://github.com/Clutch0011/melonDS-NX2/releases/download/v4.0/melonDS-NX2.nro
 app	mgba	nro	1.0.0	mGBA	jackspence7 / mGBA team	Emulators	Native mGBA port for Switch 2 homebrew. Play your own GBA games with sound, save states and screen modes. GB/GBC support is present but was not tested by the port author.
 repository	https://github.com/jackspence7/GBA-kaiHEN
 file	18192371	d36444da81498d6cae058745117f659a3cfb3d2fffb609bfbcf05a4a98c820ae	launcher.nro
