@@ -50,10 +50,10 @@ app	blacklist-tool	nro	1.1.0	blacklist-tool	s8n	Tools	System utility to inspect 
 repository	https://github.com/s8n/blacklist-tool
 file	477381	4f49a482668fa2560188c4cb409534e9c802a3e273d2e9a4fc057966f3b7d381	launcher.nro
 github	https://github.com/s8n/blacklist-tool/releases/download/v1.1.0/blacklist-tool-switch2.nro
-app	n-launcher	nro	0.0.47	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
+app	n-launcher	nro	0.0.49	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
 repository	https://github.com/davidkalil10/n-launcher
-file	21177543	2d6a05ff1acf6242980ad4094e3f05bdf1063ee91f5846f7b262c3af29ad78b0	launcher.nro
-github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.47/n-launcher.nro
+file	21193927	0659aee293d3b2c665872a098904f716309e1a9375cd6335c8088068876d194b	launcher.nro
+github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.49/n-launcher.nro
 app	game-vault	nro	0.4.5	Game Vault	flex36ty / Game Vault contributors	Tools	Game and save backup, restore and file transfer utility for Switch 2. Requires the separately installed compatible kaiHEN fsipc-v1 runtime and SD helpers. This download updates only the app; follow the upstream runtime guide. Full backup/restore verification is still pending upstream.
 repository	https://github.com/flex36ty/switch2-gamevault
 file	2289863	d52106c5881a298ad72c2a8e5b62d7a0259204d19d3a8ddcaceedb58c66f2f43	launcher.nro
@@ -82,14 +82,14 @@ app	sw2transfer	nro	2.2.2	SW2Transfer	Rodpad	Tools	Multi-connection file transfe
 repository	https://github.com/Rodpad/SW2Transfer
 file	22361205	970a3f876fc17b45c1164e82679a635225f2fc49ded02c2fa967c531de51d1c8	launcher.nro
 github	https://github.com/Rodpad/SW2Transfer/releases/download/v2.2.2/sw2transfer.nro
-app	akira	nro	1.1.0	Akira	Chiaki-ng contributors	Media	Stream from your own PlayStation over Remote Play.
-repository	https://github.com/chiaki-ng/akira-ounce
-file	23307348	f68011bf74f9be5054deb4d7bc8882af4048a61eae7895526b8d4c2a955c3ce2	launcher.nro
-github	https://github.com/chiaki-ng/akira-ounce/releases/download/v1.1.0/akira.nro
 app	jksv-ns2	nro	1.0.2	JKSV-NS2	Aster145 / J-D-K (JK)	Tools	Save manager port for Switch 2 under kaiHEN. Back up and restore saves; backups are stored in /JKSV/. Close games before restoring. The interface defaults to Simplified Chinese; English and Japanese are available in Settings after restarting.
 repository	https://github.com/Aster145/JKSV-NS2
 file	20666727	0ecc78915df63cefba0229102e7b378d1fefcbcfe424345125e2998553ca317c	launcher.nro
 github	https://github.com/Aster145/JKSV-NS2/releases/download/v1.0.2/JKSV-NS2-1.0.2.nro
+app	akira	nro	1.2.0	Akira	Chiaki-ng contributors	Media	Stream from your own PlayStation over Remote Play.
+repository	https://github.com/chiaki-ng/akira-ounce
+file	23319636	2208e5e2f2fa12611c0c55e700a7c5078ecda5ace317d1046cf8082b0e0381c0	launcher.nro
+github	https://github.com/chiaki-ng/akira-ounce/releases/download/v1.2.0/akira.nro
 app	super-moonlight-nx2	nro	1.0.0	Super Moonlight NX2	davidkalil10 / Azkali	Media	Stream PC games from Sunshine over LAN or the built-in Tailscale tunnel. Requires a Sunshine host and kaiHEN 20261114c or newer. Select H.264 in Settings before streaming; the release notes report an AV1 startup issue.
 repository	https://github.com/davidkalil10/super-moonlight-nx2
 file	13822737	732efef01dae852adfffe2dfee9f027deaa38f2a3167501b1ca53654aef98328	launcher.nro
