@@ -58,10 +58,10 @@ app	chromium-nx	nro	0.2.0	Chromium NX (Switch 2)	shodowlo	Tools	Chromium browser
 repository	https://github.com/shodowlo/chromium-nx
 file	39704030	68652106987d72abd3423b43fff5e4d5f1499ff167e8197c178559e49f0aeab2	launcher.nro
 github	https://github.com/shodowlo/chromium-nx/releases/download/v0.2.0/chromium-nx2.nro
-app	yataidon	nro-zip	2026.12.25.181702	YataiDON	Yonokid	Games	Taiko-style rhythm game and TJA chart player. Supply your own songs and charts.
+app	yataidon	nro-zip	2026.12.26.064920	YataiDON	Yonokid	Games	Taiko-style rhythm game and TJA chart player. Supply your own songs and charts.
 repository	https://github.com/Yonokid/YataiDON
-file	42971790	26af1730f07fc983dbd45426a20b629b8c9b5a1d1d61cef0d611e0cf8d189e28	launcher.nro
-zip	24923337	ddbf847a9e7177e267bad9ccfd8d788afb8d3747891c5c181dcd17563b962562	switch/YataiDON/YataiDON.nro
+file	43152014	1e4bc878b96e59cef58fc9a5d4a064e9f840b53145b69b8bff2e03692340c6eb	launcher.nro
+zip	25023338	19939c09a14eae1d03164bd576a3e68985622ca6b6018ba44fe34f44e48711ae	switch/YataiDON/YataiDON.nro
 github	https://github.com/Yonokid/YataiDON/releases/download/latest/YataiDON-Switch2.zip
 app	blacklist-tool	nro	1.1.0	blacklist-tool	s8n	Tools	System utility to inspect or modify the Switch 2 FunctionBlackList. Write operations persist across reboots and may affect Nintendo service access. Follow the upstream instructions. This is the latest release with a published Switch 2 NRO.
 repository	https://github.com/s8n/blacklist-tool
@@ -99,14 +99,14 @@ app	cemu-nx2	nro	1.4.1	Cemu-NX2 (TheAJLive)	TheAJLive / Cemu team	Emulators	Wii 
 repository	https://github.com/TheAJLive/Cemu-NX2
 file	89892006	2e3faff528d0928bf48c5bd48743d62c31e58a45dd4d5b8fe080804a2c81643d	launcher.nro
 github	https://github.com/TheAJLive/Cemu-NX2/releases/download/v1.4.1/cemu-switch2.nro
-app	sw2transfer	nro	2.2.2	SW2Transfer	Rodpad	Tools	Multi-connection file transfer and file management server for Switch 2. Use the upstream sw2xfer.py client on your PC; see the repository for setup.
-repository	https://github.com/Rodpad/SW2Transfer
-file	22361205	970a3f876fc17b45c1164e82679a635225f2fc49ded02c2fa967c531de51d1c8	launcher.nro
-github	https://github.com/Rodpad/SW2Transfer/releases/download/v2.2.2/sw2transfer.nro
 app	jksv-ns2	nro	1.0.2	JKSV-NS2	Aster145 / J-D-K (JK)	Tools	Save manager port for Switch 2 under kaiHEN. Back up and restore saves; backups are stored in /JKSV/. Close games before restoring. The interface defaults to Simplified Chinese; English and Japanese are available in Settings after restarting.
 repository	https://github.com/Aster145/JKSV-NS2
 file	20666727	0ecc78915df63cefba0229102e7b378d1fefcbcfe424345125e2998553ca317c	launcher.nro
 github	https://github.com/Aster145/JKSV-NS2/releases/download/v1.0.2/JKSV-NS2-1.0.2.nro
+app	sw2transfer	nro	2.2.2	SW2Transfer	Rodpad	Tools	Multi-connection file transfer and file management server for Switch 2. Use the upstream sw2xfer.py client on your PC; see the repository for setup.
+repository	https://github.com/Rodpad/SW2Transfer
+file	22361205	970a3f876fc17b45c1164e82679a635225f2fc49ded02c2fa967c531de51d1c8	launcher.nro
+github	https://github.com/Rodpad/SW2Transfer/releases/download/v2.2.2/sw2transfer.nro
 app	reset-launch-version	nro-zip	2026.11.21.212918	Reset Launch Version	cainan-c	Tools	View the recorded launch version of installed titles and reset it for a selected title.
 repository	https://github.com/cainan-c/reset-launch-version
 file	1904323	e7daac825161b6a17fe1b4d1a489e7a1580a239051db2658ee84ba931aae62f3	launcher.nro
@@ -289,6 +289,14 @@ repository	https://github.com/NoelleTGS/ounsu
 file	179569553	6a903ae08f0f3091a2e8674870b16daa0782d6e6ff36b43a7cd0bde4a37b9fbd	launcher.nro
 zip	187036648	b916180874d4ef311e4a8909410b26665b09b6c679a6f46c5afe32257f2898f3	switch/ounsu/ounsu.nro
 github	https://github.com/NoelleTGS/ounsu/releases/download/2026.1225.0/ounsu-2026.1225.0.zip
+app	pkforge-animated	nro	0.7.5	PKForge (Animated)	sh00kapic	Tools	Offline Pokemon save editor with animated sprites and portraits. Use exported save copies and keep backups of the originals.
+repository	https://github.com/sh00kapic/PKForge-Switch2
+file	214915473	1dd4695cb8b2ec9516f6aa57e30dc168290077040afa27dbecd69f8dc5424cd9	launcher.nro
+github	https://github.com/sh00kapic/PKForge-Switch2/releases/download/v0.7.5/PKForge-AIO-Animated.nro
+app	pkforge	nro	0.7.5	PKForge (Switch 2)	sh00kapic / PKForge contributors	Tools	Offline Pokemon save editor for Switch 2. Place exported save copies in /switch/PKForge/saves/ and export edits to /switch/PKForge/exports/. Optional portraits and local Mystery Gift catalogs are configured separately; editing works without them. Keep backups of your original saves.
+repository	https://github.com/sh00kapic/PKForge-Switch2
+file	69384189	e72bb8e80dc16ee517e7a4c58b5079264d2a8a37c1e8075f9cdc95f5de29357c	launcher.nro
+github	https://github.com/sh00kapic/PKForge-Switch2/releases/download/v0.7.5/PKForge-2D.nro
 app	punktfunk	nro	0.1.0	PunktFunk	d0vere / punktfunk contributors	Media	Stream PC games to Switch 2 over your home network. Requires the punktfunk host on your PC, kaiHEN and full application memory. Handheld mode is recommended by the port author; pair with the PIN shown by your host.
 repository	https://github.com/d0vere/punktfunk-client-switch2
 file	41140096	7f8a533dd07cdd7a338cd0b1612982ccb4819d03cee1c7664349a030b2c28457	launcher.nro
@@ -303,14 +311,6 @@ repository	https://github.com/ac1dburnz/melonDS-switch2
 file	18606615	a345f29e8ac4266e202d83bb85fad17394a9bc19b27b2386d56fa2e64ec9d97f	launcher.nro
 zip	5864631	1bc6c7029219a42cdb6e256a895724da952a6a1251054f4450b7c804cf6db275	switch/melonds/melonds-switch2.nro
 github	https://github.com/ac1dburnz/melonDS-switch2/releases/download/v0.8.3-s2-test.1/melonds-switch2-experimental.zip
-app	pkforge-animated	nro	0.7.5	PKForge (Animated)	sh00kapic	Tools	Offline Pokemon save editor with animated sprites and portraits. Use exported save copies and keep backups of the originals.
-repository	https://github.com/sh00kapic/PKForge-Switch2
-file	214915473	1dd4695cb8b2ec9516f6aa57e30dc168290077040afa27dbecd69f8dc5424cd9	launcher.nro
-github	https://github.com/sh00kapic/PKForge-Switch2/releases/download/v0.7.5/PKForge-AIO-Animated.nro
-app	pkforge	nro	0.7.5	PKForge (Switch 2)	sh00kapic / PKForge contributors	Tools	Offline Pokemon save editor for Switch 2. Place exported save copies in /switch/PKForge/saves/ and export edits to /switch/PKForge/exports/. Optional portraits and local Mystery Gift catalogs are configured separately; editing works without them. Keep backups of your original saves.
-repository	https://github.com/sh00kapic/PKForge-Switch2
-file	69384189	e72bb8e80dc16ee517e7a4c58b5079264d2a8a37c1e8075f9cdc95f5de29357c	launcher.nro
-github	https://github.com/sh00kapic/PKForge-Switch2/releases/download/v0.7.5/PKForge-2D.nro
 app	smw	nro-zip	2.0.0-oz5	Super Mario War	HunterMario	Games	Multiplayer platform battle game. Includes game data, maps and music.
 repository	https://github.com/HunterMario/supermariowar-oz
 file	21280825	be4c31caa3d4e48962302ac48157991e1d513750d1df658890f0fb4909b562fe	launcher.nro
