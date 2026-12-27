@@ -141,6 +141,10 @@ app	moader	nro	0.1.2	Moader	H644b	Tools	Mod manager with console and browser int
 repository	https://github.com/H644b/Moader
 file	1937336	e251020bcd550afc72982ac80bf54a1060ff6aca8b3ffdb401a36c01c44ae9eb	launcher.nro
 github	https://github.com/H644b/Moader/releases/download/v0.1.2/Moader.nro
+app	sshd	nro	1.0.1	sshd for Switch 2	shubshub	Tools	SSH and SFTP server for Switch 2 under kaiHEN. Uses public-key authentication. Add your public key to authorized_keys in /switch/sshd/ before connecting.
+repository	https://github.com/shubshub/sshd-switch2
+file	788677	b6a5c92aec0b24de56da3c23dd922306cb14e3b34db7cfe07b9ffa39b9440490	launcher.nro
+github	https://github.com/shubshub/sshd-switch2/releases/download/v1.0.1/sshd.nro
 app	nhse	nro	4.2.0	NHSE	sh00kapic / NHSE contributors	Tools	Animal Crossing: New Horizons save editor for Switch 2. Close the game before editing; saves are backed up when opened and written when you confirm Save. Includes console and SD save editing; some desktop features are unavailable.
 repository	https://github.com/sh00kapic/nhse
 file	9690681	06325e61cf5753e972f8126dbaaaaff10c1db0f1ffcf37d9d8b6fa3213320b1d	launcher.nro
@@ -153,10 +157,6 @@ app	kailocale	nro	0.1.1	KaiLocale	thedavidweng	Tools	Change the Switch 2 system 
 repository	https://github.com/thedavidweng/kailocale
 file	2938427	5d1c92bed97978d747e80b3f3714b8788e3fbc5333bcbb174d0dd5b2a0f93983	launcher.nro
 github	https://github.com/thedavidweng/kailocale/releases/download/v0.1.1/KaiLocale.nro
-app	sshd	nro	1.0.1	sshd for Switch 2	shubshub	Tools	SSH and SFTP server for Switch 2 under kaiHEN. Uses public-key authentication. Add your public key to authorized_keys in /switch/sshd/ before connecting.
-repository	https://github.com/shubshub/sshd-switch2
-file	788677	b6a5c92aec0b24de56da3c23dd922306cb14e3b34db7cfe07b9ffa39b9440490	launcher.nro
-github	https://github.com/shubshub/sshd-switch2/releases/download/v1.0.1/sshd.nro
 app	nxgallery	nro	2.0.0-switch2-1	NXGallery	iUltimateLP / wowilookgood	Media	View console captures and transfer them to a browser over your local network.
 repository	https://github.com/wowilookgood/NXGallery
 file	20421866	86574515d2a5d61cbbb44411503ac888a2725375d9d864c8f0cec0efd3e9e0a2	launcher.nro
