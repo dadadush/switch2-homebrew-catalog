@@ -169,10 +169,10 @@ app	90dns-tester	nro	1.0.5-Ounce	90DNS Tester	souldbminerr / 90DNS Tester contri
 repository	https://github.com/souldbminerr/90DNS-Tester
 file	444366	a33cd6925822b5b890a1a7366ad2e433dd49e240508cd82f8f726465fad83316	launcher.nro
 github	https://github.com/souldbminerr/90DNS-Tester/releases/download/1.0.5-Ounce/Switch_90DNS_tester.nro
-app	melonds-nx2	nro	4.1	melonDS-NX2	Clutch0011 / melonDS contributors	Emulators	Beta Nintendo DS emulator for Switch 2. Uses FreeBIOS by default and can also use your own BIOS and firmware. Supply your own DS games.
+app	melonds-nx2	nro	5.0	melonDS-NX2	Clutch0011 / melonDS contributors	Emulators	Beta Nintendo DS emulator for Switch 2. Uses FreeBIOS by default and can also use your own BIOS and firmware. Supply your own DS games.
 repository	https://github.com/Clutch0011/melonDS-NX2
-file	21616166	2c249ccc6748cdfddd607560521454e52b6d655d536dffc3f353e2ee019ad6ca	launcher.nro
-github	https://github.com/Clutch0011/melonDS-NX2/releases/download/v4.1/melonDS-NX2.nro
+file	22779430	21ac59f887693a8eb93ed85b9035ce85a809c565c5655125287acc48dda37371	launcher.nro
+github	https://github.com/Clutch0011/melonDS-NX2/releases/download/v5.0/melonDS-NX2.nro
 app	switch2now	nro	1.3.0	Switch2NOW	davidkalil10 / Blade-Punisher	Media	Native GeForce NOW client for Switch 2. Requires a GeForce NOW account, a supported region and an internet connection. Uses the dedicated Switch 2 build.
 repository	https://github.com/davidkalil10/Switch2NOW
 file	47569574	2591acba44f99645a9b1de80eac8aef7ae7a8d70083492fd0a4014b8ef38eeb3	launcher.nro
