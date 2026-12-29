@@ -222,6 +222,10 @@ app	sw2snes	nro	1.6.2	SW2SNES	Rodpad / Snes9x contributors	Emulators	SNES emulat
 repository	https://github.com/Rodpad/SW2SNES
 file	43838656	98bf2a116a7197f51b6f67c248ede00d39a5505796c25198e1e3eaa5007655a7	launcher.nro
 github	https://github.com/Rodpad/SW2SNES/releases/download/v1.6.2/sw2snes.nro
+app	wiliwili-plus	nro	1.6.3	wiliwili-plus	thedavidweng / wiliwili contributors	Media	Bilibili video client for Switch 2 with danmaku, playback settings and multiple CDN options. Requires kaiHEN and an internet connection.
+repository	https://github.com/thedavidweng/wiliwili-plus
+file	42032383	4170ab02530cdf7bc9869d04bc6e7c403af91431c119525eb839fdc3dd9eb157	launcher.nro
+github	https://github.com/thedavidweng/wiliwili-plus/releases/download/v1.6.3/wiliwili-plus.nro
 app	kairadio	nro	1.7.0	KaiRadio	mizuiroame	Media	Listen to internet radio and podcasts on Switch 2 under kaiHEN. Browse stations by country or genre, search by name and save favourites. Requires an internet connection.
 repository	https://github.com/mizuiroame/kairadio
 file	22049107	c0945c76b63e65b82203abd0e387fd9f2a25ec252c23cf7330866327634c7534	launcher.nro
@@ -246,10 +250,6 @@ app	switch2iptv	nro	1.0.8	Switch2 IPTV	davidkalil10	Media	Watch TV from your own
 repository	https://github.com/davidkalil10/switch2iptv
 file	47106853	70b76e5a8f8c9df425936c5a8d3d6b9ade049863398b5fd2ac2d52810957074b	launcher.nro
 github	https://github.com/davidkalil10/switch2iptv/releases/download/v1.0.8/IptvPlayerSwitch-switch2.nro
-app	wiliwili-plus	nro	1.6.3	wiliwili-plus	thedavidweng / wiliwili contributors	Media	Bilibili video client for Switch 2 with danmaku, playback settings and multiple CDN options. Requires kaiHEN and an internet connection.
-repository	https://github.com/thedavidweng/wiliwili-plus
-file	42032383	4170ab02530cdf7bc9869d04bc6e7c403af91431c119525eb839fdc3dd9eb157	launcher.nro
-github	https://github.com/thedavidweng/wiliwili-plus/releases/download/v1.6.3/wiliwili-plus.nro
 app	chocolate-doom	nro	20261114	Chocolate Doom	kurumuz / Chocolate Doom contributors	Games	Play classic Doom with the Chocolate Doom engine on Switch 2. Put your own Doom IWAD and the configuration files from the release next to the installed NRO.
 repository	https://github.com/kurumuz/chocolate-doom-nx
 file	19391430	fead81ce9a3c6303f874453c6e402a62a350c9b42a9b5a3384b3fbfb56310108	launcher.nro
@@ -266,6 +266,10 @@ app	punktfunk	nro	0.1.0	PunktFunk	d0vere / punktfunk contributors	Media	Stream P
 repository	https://github.com/d0vere/punktfunk-client-switch2
 file	41140096	7f8a533dd07cdd7a338cd0b1612982ccb4819d03cee1c7664349a030b2c28457	launcher.nro
 github	https://github.com/d0vere/punktfunk-client-switch2/releases/download/v0.1.0/punktfunk-switch2.nro
+app	nxengine-evo	nro	2.6.5-oz	NXEngine-evo (Switch 2)	ya-v-ia / NXEngine-evo contributors	Games	Switch 2 port of the open-source NXEngine-evo engine for Cave Story. This entry uses the Ounce build. Follow the repository for game resources and controls; user data is stored relative to the NRO location.
+repository	https://github.com/ya-v-ia/ounce-nxengine-evo
+file	58013138	47d456b3b221db54b6a2f8ada0d0c56549f90f9d0a8808df1ce1bb440256e30f	launcher.nro
+github	https://github.com/ya-v-ia/ounce-nxengine-evo/releases/download/v2.6.5-oz/Ounce-NXEngine-Evo-2.6.5.nro
 app	buttonbreak-switch2	nro	1.0	Button Break	StrongEnough295	Games	Switch 2 port of Button Break, a short homebrew game about pressing the right buttons.
 repository	https://github.com/StrongEnough295/ButtonBreakSwitch2
 file	525828	9b294f303d44dc0e5c71f18087609e1be9e6cf8897bc1366ba785c31743c2947	launcher.nro
@@ -278,7 +282,3 @@ app	netsurf	nro	3.12-switch2	NetSurf	davidkalil10 / NetSurf contributors	Tools	N
 repository	https://github.com/davidkalil10/netsurf-switch2
 file	43937762	251fd5337a45e86e0af63e89a3633964a78e7b1bb06ecc17560d9f009079b13c	launcher.nro
 github	https://github.com/davidkalil10/netsurf-switch2/releases/download/v3.12-switch2/netsurf-switch2.nro
-app	nxengine-evo	nro	2.6.5-oz	NXEngine-evo (Switch 2)	ya-v-ia / NXEngine-evo contributors	Games	Switch 2 port of the open-source NXEngine-evo engine for Cave Story. This entry uses the Ounce build. Follow the repository for game resources and controls; user data is stored relative to the NRO location.
-repository	https://github.com/ya-v-ia/ounce-nxengine-evo
-file	58013138	47d456b3b221db54b6a2f8ada0d0c56549f90f9d0a8808df1ce1bb440256e30f	launcher.nro
-github	https://github.com/ya-v-ia/ounce-nxengine-evo/releases/download/v2.6.5-oz/Ounce-NXEngine-Evo-2.6.5.nro
