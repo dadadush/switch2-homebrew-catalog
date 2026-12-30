@@ -141,10 +141,10 @@ app	moader	nro	0.1.2	Moader	H644b	Tools	Mod manager with console and browser int
 repository	https://github.com/H644b/Moader
 file	1937336	e251020bcd550afc72982ac80bf54a1060ff6aca8b3ffdb401a36c01c44ae9eb	launcher.nro
 github	https://github.com/H644b/Moader/releases/download/v0.1.2/Moader.nro
-app	sshd	nro	1.0.1	sshd for Switch 2	shubshub	Tools	SSH and SFTP server for Switch 2 under kaiHEN. Uses public-key authentication. Add your public key to authorized_keys in /switch/sshd/ before connecting.
+app	sshd	nro	1.1.0	sshd for Switch 2	shubshub	Tools	SSH and SFTP server for Switch 2 under kaiHEN. Uses public-key authentication. Add your public key to authorized_keys in /switch/sshd/ before connecting.
 repository	https://github.com/shubshub/sshd-switch2
-file	788677	b6a5c92aec0b24de56da3c23dd922306cb14e3b34db7cfe07b9ffa39b9440490	launcher.nro
-github	https://github.com/shubshub/sshd-switch2/releases/download/v1.0.1/sshd.nro
+file	829637	533c7976621d068316a18785e80bd1cdc8d575f6db1de691a7a3814d2aa7bce4	launcher.nro
+github	https://github.com/shubshub/sshd-switch2/releases/download/v1.1.0/sshd.nro
 app	kailocale	nro	0.1.1	KaiLocale	thedavidweng	Tools	Change the Switch 2 system language from homebrew. Lists languages reported by the console and works offline. Tested upstream on firmware 23.0.1 with kaiHEN.
 repository	https://github.com/thedavidweng/kailocale
 file	2938427	5d1c92bed97978d747e80b3f3714b8788e3fbc5333bcbb174d0dd5b2a0f93983	launcher.nro
