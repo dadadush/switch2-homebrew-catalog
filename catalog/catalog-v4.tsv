@@ -37,18 +37,18 @@ app	izdoom	nro	0.2.0	IZDOOM	IZMYSH	Games	Play all nine maps of the original DOOM
 repository	https://github.com/byizmysh/IZDOOM
 file	37316157	c5daaeb73900dcef2ed0dc0f7750b22a917d5ad784e325e9de7934719ae8c156	launcher.nro
 github	https://github.com/byizmysh/IZDOOM/releases/download/v0.2.0/izdoom.nro
-app	cemu-nx	nro	1.3.6	Cemu (NaGaa95)	NaGaa95	Emulators	Wii U emulator maintained by NaGaa95. This is the native Switch 2 build. Supply your own Wii U games.
+app	cemu-nx	nro	1.3.7	Cemu (NaGaa95)	NaGaa95	Emulators	Wii U emulator maintained by NaGaa95. This is the native Switch 2 build. Supply your own Wii U games.
 repository	https://github.com/NaGaa95/Cemu-nx
-file	152908150	6b68a51020719cec07b4d7e0bdec431c542c5a8f306a66a4a03306a803ebdd9c	launcher.nro
-github	https://github.com/NaGaa95/Cemu-nx/releases/download/1.3.6/cemu-nx2.nro
-app	dolphin	nro	1.2.5	Dolphin	NaGaa95 / Dolphin team	Emulators	GameCube and Wii emulator for Switch 2 with Vulkan, OpenGL, Drako3D and GameShare. Supports Joy-Con mouse input. Supply your own games.
+file	130740598	5690219f7e1905741346fbf3f52e20cffb12dfce30d254392d5cf09b38ce5236	launcher.nro
+github	https://github.com/NaGaa95/Cemu-nx/releases/download/1.3.7/cemu-nx2.nro
+app	dolphin	nro	1.2.6	Dolphin	NaGaa95 / Dolphin team	Emulators	GameCube and Wii emulator for Switch 2 with Vulkan, OpenGL, Drako3D and GameShare. Supports Joy-Con mouse input. Supply your own games.
 repository	https://github.com/NaGaa95/dolphin-nx
-file	92400744	756b648f72b033b2f845b876ee6651754ad8a38302681031520db00c750e8a60	launcher.nro
-github	https://github.com/NaGaa95/dolphin-nx/releases/download/1.2.5/dolphin-nx2.nro
-app	vita3k-nx2	nro	1.5.2	Vita3K-nx2	NaGaa95 / Vita3K contributors	Emulators	PlayStation Vita emulator for Switch 2 with Vulkan and GameShare. Use full application memory and supply your own firmware, fonts, games and licenses.
+file	94038792	fb6636ee3f65ae2d5f933a701f904579e021d7c0fdaeeb276eea3c1b20401671	launcher.nro
+github	https://github.com/NaGaa95/dolphin-nx/releases/download/1.2.6/dolphin-nx2.nro
+app	vita3k-nx2	nro	1.5.3	Vita3K-nx2	NaGaa95 / Vita3K contributors	Emulators	PlayStation Vita emulator for Switch 2 with Vulkan and GameShare. Use full application memory and supply your own firmware, fonts, games and licenses.
 repository	https://github.com/NaGaa95/Vita3K-nx
-file	90418688	80a6091dc1e39ca9cd70550c9a9d6c1cc6e1cbb8850f90d8f12cbc605666241c	launcher.nro
-github	https://github.com/NaGaa95/Vita3K-nx/releases/download/1.5.2/Vita3K-NX2.nro
+file	91386416	7169510ca271b06b6497db041cfa4f5988fce4078a2571f49f186970f8d9ebea	launcher.nro
+github	https://github.com/NaGaa95/Vita3K-nx/releases/download/1.5.3/Vita3K-NX2.nro
 app	gmca	nro-zip	1.5.0	GMCA	thcolin	Media	Gamepad Media Center Aggregator. Browse and play media with a controller. The Switch 2 build is in beta.
 repository	https://github.com/thcolin/gamepad-media-center-aggregator
 file	49144265	0dc61b231450aab1093b5f62f0f35cc32e772ba7ff369083175664f6d194893c	launcher.nro
@@ -67,10 +67,10 @@ app	blacklist-tool	nro	1.1.0	blacklist-tool	s8n	Tools	System utility to inspect 
 repository	https://github.com/s8n/blacklist-tool
 file	477381	4f49a482668fa2560188c4cb409534e9c802a3e273d2e9a4fc057966f3b7d381	launcher.nro
 github	https://github.com/s8n/blacklist-tool/releases/download/v1.1.0/blacklist-tool-switch2.nro
-app	n-launcher	nro	0.0.52	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
+app	n-launcher	nro	0.0.53	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
 repository	https://github.com/davidkalil10/n-launcher
-file	23553223	a46234a77247008427859a690aa340d076ff5e9e7df9c7d5bf870151d20b0b44	launcher.nro
-github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.52/n-launcher.nro
+file	23553223	2aa5a8c10417192a30ca08f2c1386feac73d2eb98386aa380d3dfbf7cba2d3c8	launcher.nro
+github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.53/n-launcher.nro
 app	game-vault	nro	0.4.5	Game Vault	flex36ty / Game Vault contributors	Tools	Game and save backup, restore and file transfer utility for Switch 2. Requires the separately installed compatible kaiHEN fsipc-v1 runtime and SD helpers. This download updates only the app; follow the upstream runtime guide. Full backup/restore verification is still pending upstream.
 repository	https://github.com/flex36ty/switch2-gamevault
 file	2289863	d52106c5881a298ad72c2a8e5b62d7a0259204d19d3a8ddcaceedb58c66f2f43	launcher.nro
@@ -99,14 +99,14 @@ app	cemu-nx2	nro	1.4.1	Cemu-NX2 (TheAJLive)	TheAJLive / Cemu team	Emulators	Wii 
 repository	https://github.com/TheAJLive/Cemu-NX2
 file	89892006	2e3faff528d0928bf48c5bd48743d62c31e58a45dd4d5b8fe080804a2c81643d	launcher.nro
 github	https://github.com/TheAJLive/Cemu-NX2/releases/download/v1.4.1/cemu-switch2.nro
-app	jksv-ns2	nro	1.0.2	JKSV-NS2	Aster145 / J-D-K (JK)	Tools	Save manager port for Switch 2 under kaiHEN. Back up and restore saves; backups are stored in /JKSV/. Close games before restoring. The interface defaults to Simplified Chinese; English and Japanese are available in Settings after restarting.
-repository	https://github.com/Aster145/JKSV-NS2
-file	20666727	0ecc78915df63cefba0229102e7b378d1fefcbcfe424345125e2998553ca317c	launcher.nro
-github	https://github.com/Aster145/JKSV-NS2/releases/download/v1.0.2/JKSV-NS2-1.0.2.nro
 app	sw2transfer	nro	2.2.2	SW2Transfer	Rodpad	Tools	Multi-connection file transfer and file management server for Switch 2. Use the upstream sw2xfer.py client on your PC; see the repository for setup.
 repository	https://github.com/Rodpad/SW2Transfer
 file	22361205	970a3f876fc17b45c1164e82679a635225f2fc49ded02c2fa967c531de51d1c8	launcher.nro
 github	https://github.com/Rodpad/SW2Transfer/releases/download/v2.2.2/sw2transfer.nro
+app	jksv-ns2	nro	1.0.2	JKSV-NS2	Aster145 / J-D-K (JK)	Tools	Save manager port for Switch 2 under kaiHEN. Back up and restore saves; backups are stored in /JKSV/. Close games before restoring. The interface defaults to Simplified Chinese; English and Japanese are available in Settings after restarting.
+repository	https://github.com/Aster145/JKSV-NS2
+file	20666727	0ecc78915df63cefba0229102e7b378d1fefcbcfe424345125e2998553ca317c	launcher.nro
+github	https://github.com/Aster145/JKSV-NS2/releases/download/v1.0.2/JKSV-NS2-1.0.2.nro
 app	reset-launch-version	nro-zip	2026.11.21.212918	Reset Launch Version	cainan-c	Tools	View the recorded launch version of installed titles and reset it for a selected title.
 repository	https://github.com/cainan-c/reset-launch-version
 file	1904323	e7daac825161b6a17fe1b4d1a489e7a1580a239051db2658ee84ba931aae62f3	launcher.nro
@@ -164,14 +164,14 @@ app	moader	nro	0.1.2	Moader	H644b	Tools	Mod manager with console and browser int
 repository	https://github.com/H644b/Moader
 file	1937336	e251020bcd550afc72982ac80bf54a1060ff6aca8b3ffdb401a36c01c44ae9eb	launcher.nro
 github	https://github.com/H644b/Moader/releases/download/v0.1.2/Moader.nro
-app	sshd	nro	1.1.0	sshd for Switch 2	shubshub	Tools	SSH and SFTP server for Switch 2 under kaiHEN. Uses public-key authentication. Add your public key to authorized_keys in /switch/sshd/ before connecting.
-repository	https://github.com/shubshub/sshd-switch2
-file	829637	533c7976621d068316a18785e80bd1cdc8d575f6db1de691a7a3814d2aa7bce4	launcher.nro
-github	https://github.com/shubshub/sshd-switch2/releases/download/v1.1.0/sshd.nro
 app	kailocale	nro	0.1.1	KaiLocale	thedavidweng	Tools	Change the Switch 2 system language from homebrew. Lists languages reported by the console and works offline. Tested upstream on firmware 23.0.1 with kaiHEN.
 repository	https://github.com/thedavidweng/kailocale
 file	2938427	5d1c92bed97978d747e80b3f3714b8788e3fbc5333bcbb174d0dd5b2a0f93983	launcher.nro
 github	https://github.com/thedavidweng/kailocale/releases/download/v0.1.1/KaiLocale.nro
+app	sshd	nro	1.1.0	sshd for Switch 2	shubshub	Tools	SSH and SFTP server for Switch 2 under kaiHEN. Uses public-key authentication. Add your public key to authorized_keys in /switch/sshd/ before connecting.
+repository	https://github.com/shubshub/sshd-switch2
+file	829637	533c7976621d068316a18785e80bd1cdc8d575f6db1de691a7a3814d2aa7bce4	launcher.nro
+github	https://github.com/shubshub/sshd-switch2/releases/download/v1.1.0/sshd.nro
 app	nhse	nro	4.2.0	NHSE	sh00kapic / NHSE contributors	Tools	Animal Crossing: New Horizons save editor for Switch 2. Close the game before editing; saves are backed up when opened and written when you confirm Save. Includes console and SD save editing; some desktop features are unavailable.
 repository	https://github.com/sh00kapic/nhse
 file	9690681	06325e61cf5753e972f8126dbaaaaff10c1db0f1ffcf37d9d8b6fa3213320b1d	launcher.nro
