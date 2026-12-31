@@ -81,10 +81,10 @@ app	brewstore	nro	1.6.2	Brewstore	HerXayah	Tools	Homebrew catalog and downloader
 repository	https://github.com/HerXayah/brewstore
 file	1056064	5dd1ea77f42211d5de214054be1570d9705b915a4e136cce1400f69098f658f2	launcher.nro
 github	https://github.com/HerXayah/brewstore/releases/download/1.6.2/brewstore.nro
-app	sw2transfer	nro	2.2.2	SW2Transfer	Rodpad	Tools	Multi-connection file transfer and file management server for Switch 2. Use the upstream sw2xfer.py client on your PC; see the repository for setup.
+app	sw2transfer	nro	2.3.0	SW2Transfer	Rodpad	Tools	Multi-connection file transfer and file management server for Switch 2. Use the upstream sw2xfer.py client on your PC; see the repository for setup.
 repository	https://github.com/Rodpad/SW2Transfer
-file	22361205	970a3f876fc17b45c1164e82679a635225f2fc49ded02c2fa967c531de51d1c8	launcher.nro
-github	https://github.com/Rodpad/SW2Transfer/releases/download/v2.2.2/sw2transfer.nro
+file	22471669	e69dc3fa2634372916b610e2403be40c79a5db5f13efdfc03db0eed08aa60210	launcher.nro
+github	https://github.com/Rodpad/SW2Transfer/releases/download/v2.3.0/sw2transfer.nro
 app	jksv-ns2	nro	1.0.2	JKSV-NS2	Aster145 / J-D-K (JK)	Tools	Save manager port for Switch 2 under kaiHEN. Back up and restore saves; backups are stored in /JKSV/. Close games before restoring. The interface defaults to Simplified Chinese; English and Japanese are available in Settings after restarting.
 repository	https://github.com/Aster145/JKSV-NS2
 file	20666727	0ecc78915df63cefba0229102e7b378d1fefcbcfe424345125e2998553ca317c	launcher.nro
