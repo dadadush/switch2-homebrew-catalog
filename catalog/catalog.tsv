@@ -262,10 +262,10 @@ app	pkforge	nro	0.7.5	PKForge (Switch 2)	sh00kapic / PKForge contributors	Tools	
 repository	https://github.com/sh00kapic/PKForge-Switch2
 file	69384189	e72bb8e80dc16ee517e7a4c58b5079264d2a8a37c1e8075f9cdc95f5de29357c	launcher.nro
 github	https://github.com/sh00kapic/PKForge-Switch2/releases/download/v0.7.5/PKForge-2D.nro
-app	punktfunk	nro	0.1.0	PunktFunk	d0vere / punktfunk contributors	Media	Stream PC games to Switch 2 over your home network. Requires the punktfunk host on your PC, kaiHEN and full application memory. Handheld mode is recommended by the port author; pair with the PIN shown by your host.
+app	punktfunk	nro	1.6.0	PunktFunk	d0vere / punktfunk contributors	Media	Stream PC games to Switch 2 over your home network. Requires the punktfunk host on your PC, kaiHEN and full application memory. Handheld mode is recommended by the port author; pair with the PIN shown by your host.
 repository	https://github.com/d0vere/punktfunk-client-switch2
-file	41140096	7f8a533dd07cdd7a338cd0b1612982ccb4819d03cee1c7664349a030b2c28457	launcher.nro
-github	https://github.com/d0vere/punktfunk-client-switch2/releases/download/v0.1.0/punktfunk-switch2.nro
+file	43282304	ab50dd4ac21bc1db0e709def55a135257f1baadd5d4d4698b6feaf606a9ed7af	launcher.nro
+github	https://github.com/d0vere/punktfunk-client-switch2/releases/download/v1.6.0/punktfunk-switch2.nro
 app	nxengine-evo	nro	2.6.5-oz	NXEngine-evo (Switch 2)	ya-v-ia / NXEngine-evo contributors	Games	Switch 2 port of the open-source NXEngine-evo engine for Cave Story. This entry uses the Ounce build. Follow the repository for game resources and controls; user data is stored relative to the NRO location.
 repository	https://github.com/ya-v-ia/ounce-nxengine-evo
 file	58013138	47d456b3b221db54b6a2f8ada0d0c56549f90f9d0a8808df1ce1bb440256e30f	launcher.nro
