@@ -37,14 +37,14 @@ app	izdoom	nro	0.2.0	IZDOOM	IZMYSH	Games	Play all nine maps of the original DOOM
 repository	https://github.com/byizmysh/IZDOOM
 file	37316157	c5daaeb73900dcef2ed0dc0f7750b22a917d5ad784e325e9de7934719ae8c156	launcher.nro
 github	https://github.com/byizmysh/IZDOOM/releases/download/v0.2.0/izdoom.nro
-app	cemu-nx	nro	1.3.7	Cemu (NaGaa95)	NaGaa95	Emulators	Wii U emulator maintained by NaGaa95. This is the native Switch 2 build. Supply your own Wii U games.
+app	cemu-nx	nro	1.3.8	Cemu (NaGaa95)	NaGaa95	Emulators	Wii U emulator maintained by NaGaa95. This is the native Switch 2 build. Supply your own Wii U games.
 repository	https://github.com/NaGaa95/Cemu-nx
-file	130740598	5690219f7e1905741346fbf3f52e20cffb12dfce30d254392d5cf09b38ce5236	launcher.nro
-github	https://github.com/NaGaa95/Cemu-nx/releases/download/1.3.7/cemu-nx2.nro
-app	dolphin	nro	1.2.6	Dolphin	NaGaa95 / Dolphin team	Emulators	GameCube and Wii emulator for Switch 2 with Vulkan, OpenGL, Drako3D and GameShare. Supports Joy-Con mouse input. Supply your own games.
+file	130752886	83a4f5be223cf7b357d141eca709a916e5fdf333f52eca99106154814a6494c6	launcher.nro
+github	https://github.com/NaGaa95/Cemu-nx/releases/download/1.3.8/cemu-nx2.nro
+app	dolphin	nro	1.2.7	Dolphin	NaGaa95 / Dolphin team	Emulators	GameCube and Wii emulator for Switch 2 with Vulkan, OpenGL, Drako3D and GameShare. Supports Joy-Con mouse input. Supply your own games.
 repository	https://github.com/NaGaa95/dolphin-nx
-file	94038792	fb6636ee3f65ae2d5f933a701f904579e021d7c0fdaeeb276eea3c1b20401671	launcher.nro
-github	https://github.com/NaGaa95/dolphin-nx/releases/download/1.2.6/dolphin-nx2.nro
+file	94088712	afc8ae776bc36b80e849788ca559722de9eafaae0f95e94bc092e524b2b2c76c	launcher.nro
+github	https://github.com/NaGaa95/dolphin-nx/releases/download/1.2.7/dolphin-nx2.nro
 app	vita3k-nx2	nro	1.5.3	Vita3K-nx2	NaGaa95 / Vita3K contributors	Emulators	PlayStation Vita emulator for Switch 2 with Vulkan and GameShare. Use full application memory and supply your own firmware, fonts, games and licenses.
 repository	https://github.com/NaGaa95/Vita3K-nx
 file	91386416	7169510ca271b06b6497db041cfa4f5988fce4078a2571f49f186970f8d9ebea	launcher.nro
@@ -58,10 +58,10 @@ app	chromium-nx	nro	0.2.0	Chromium NX (Switch 2)	shodowlo	Tools	Chromium browser
 repository	https://github.com/shodowlo/chromium-nx
 file	39704030	68652106987d72abd3423b43fff5e4d5f1499ff167e8197c178559e49f0aeab2	launcher.nro
 github	https://github.com/shodowlo/chromium-nx/releases/download/v0.2.0/chromium-nx2.nro
-app	yataidon	nro-zip	2027.01.02.004554	YataiDON	Yonokid	Games	Taiko-style rhythm game and TJA chart player. Supply your own songs and charts.
+app	yataidon	nro-zip	2027.01.02.021303	YataiDON	Yonokid	Games	Taiko-style rhythm game and TJA chart player. Supply your own songs and charts.
 repository	https://github.com/Yonokid/YataiDON
-file	44951246	f8f5a4e19e721be25cf11daec320cd6472327f67b5e6cf724d730e475919224c	launcher.nro
-zip	25939491	8dd70c0eae6089c2d485382f1623d20a48a40cc155724884edefcf5a1fc2f1b1	switch/YataiDON/YataiDON.nro
+file	44951246	1b1ccb5f864502afbac924b76f6446c032ab3e9312667cfeecc5b425b61fd925	launcher.nro
+zip	25940103	eb820b6c9bf078a8b53d71d7f8db00fa4bff88d474ef8b2bbcf89fcd1ba4d3aa	switch/YataiDON/YataiDON.nro
 github	https://github.com/Yonokid/YataiDON/releases/download/latest/YataiDON-Switch2.zip
 app	n-launcher	nro	0.0.53	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
 repository	https://github.com/davidkalil10/n-launcher

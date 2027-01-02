@@ -34,10 +34,10 @@ app	cemu-nx2	nro	1.4.1	Cemu-NX2	TheAJLive / Cemu team	Emulators	Wii U emulator f
 repository	https://github.com/NaGaa95/Cemu-nx
 file	89892006	2e3faff528d0928bf48c5bd48743d62c31e58a45dd4d5b8fe080804a2c81643d	launcher.nro
 github	https://github.com/TheAJLive/Cemu-NX2/releases/download/v1.4.1/cemu-switch2.nro
-app	dolphin	nro	1.2.6	Dolphin	NaGaa95 / Dolphin team	Emulators	GameCube and Wii emulator for Switch 2 with Vulkan, OpenGL, Drako3D and GameShare. Supports Joy-Con mouse input. Supply your own games.
+app	dolphin	nro	1.2.7	Dolphin	NaGaa95 / Dolphin team	Emulators	GameCube and Wii emulator for Switch 2 with Vulkan, OpenGL, Drako3D and GameShare. Supports Joy-Con mouse input. Supply your own games.
 repository	https://github.com/NaGaa95/dolphin-nx
-file	94038792	fb6636ee3f65ae2d5f933a701f904579e021d7c0fdaeeb276eea3c1b20401671	launcher.nro
-github	https://github.com/NaGaa95/dolphin-nx/releases/download/1.2.6/dolphin-nx2.nro
+file	94088712	afc8ae776bc36b80e849788ca559722de9eafaae0f95e94bc092e524b2b2c76c	launcher.nro
+github	https://github.com/NaGaa95/dolphin-nx/releases/download/1.2.7/dolphin-nx2.nro
 app	vita3k-nx2	nro	1.5.3	Vita3K-nx2	NaGaa95 / Vita3K contributors	Emulators	PlayStation Vita emulator for Switch 2 with Vulkan and GameShare. Use full application memory and supply your own firmware, fonts, games and licenses.
 repository	https://github.com/NaGaa95/Vita3K-nx
 file	91386416	7169510ca271b06b6497db041cfa4f5988fce4078a2571f49f186970f8d9ebea	launcher.nro
