@@ -41,10 +41,10 @@ app	dolphin	nro	1.2.7	Dolphin	NaGaa95 / Dolphin team	Emulators	GameCube and Wii 
 repository	https://github.com/NaGaa95/dolphin-nx
 file	94088712	afc8ae776bc36b80e849788ca559722de9eafaae0f95e94bc092e524b2b2c76c	launcher.nro
 github	https://github.com/NaGaa95/dolphin-nx/releases/download/1.2.7/dolphin-nx2.nro
-app	vita3k-nx2	nro	1.5.3	Vita3K-nx2	NaGaa95 / Vita3K contributors	Emulators	PlayStation Vita emulator for Switch 2 with Vulkan and GameShare. Use full application memory and supply your own firmware, fonts, games and licenses.
+app	vita3k-nx2	nro	1.5.4	Vita3K-nx2	NaGaa95 / Vita3K contributors	Emulators	PlayStation Vita emulator for Switch 2 with Vulkan and GameShare. Use full application memory and supply your own firmware, fonts, games and licenses.
 repository	https://github.com/NaGaa95/Vita3K-nx
-file	91386416	7169510ca271b06b6497db041cfa4f5988fce4078a2571f49f186970f8d9ebea	launcher.nro
-github	https://github.com/NaGaa95/Vita3K-nx/releases/download/1.5.3/Vita3K-NX2.nro
+file	91415088	08acca8e959728266da9f7d9b12a412c10dcdb90bec5f3955c898f9d5aada789	launcher.nro
+github	https://github.com/NaGaa95/Vita3K-nx/releases/download/1.5.4/Vita3K-NX2.nro
 app	chromium-nx	nro	0.2.0	Chromium NX (Switch 2)	shodowlo	Tools	Chromium browser for Switch 2 under kaiHEN. The first launch downloads a Chromium image of about 411 MiB. If it fails to start after installing through Cheese, use the manual path /switch/chromium-nx/chromium-nx2.nro.
 repository	https://github.com/shodowlo/chromium-nx
 file	39704030	68652106987d72abd3423b43fff5e4d5f1499ff167e8197c178559e49f0aeab2	launcher.nro
@@ -89,14 +89,14 @@ app	jksv-ns2	nro	1.0.2	JKSV-NS2	Aster145 / J-D-K (JK)	Tools	Save manager port fo
 repository	https://github.com/Aster145/JKSV-NS2
 file	20666727	0ecc78915df63cefba0229102e7b378d1fefcbcfe424345125e2998553ca317c	launcher.nro
 github	https://github.com/Aster145/JKSV-NS2/releases/download/v1.0.2/JKSV-NS2-1.0.2.nro
-app	super-moonlight-nx2	nro	1.0.0	Super Moonlight NX2	davidkalil10 / Azkali	Media	Stream PC games from Sunshine over LAN or the built-in Tailscale tunnel. Requires a Sunshine host and kaiHEN 20261114c or newer. Select H.264 in Settings before streaming; the release notes report an AV1 startup issue.
-repository	https://github.com/davidkalil10/super-moonlight-nx2
-file	13822737	732efef01dae852adfffe2dfee9f027deaa38f2a3167501b1ca53654aef98328	launcher.nro
-github	https://github.com/davidkalil10/super-moonlight-nx2/releases/download/v1.0.0/super-moonlight-nx2.nro
 app	akira	nro	1.2.0	Akira	Chiaki-ng contributors	Media	Stream from your own PlayStation over Remote Play.
 repository	https://github.com/chiaki-ng/akira-ounce
 file	23319636	2208e5e2f2fa12611c0c55e700a7c5078ecda5ace317d1046cf8082b0e0381c0	launcher.nro
 github	https://github.com/chiaki-ng/akira-ounce/releases/download/v1.2.0/akira.nro
+app	super-moonlight-nx2	nro	1.0.0	Super Moonlight NX2	davidkalil10 / Azkali	Media	Stream PC games from Sunshine over LAN or the built-in Tailscale tunnel. Requires a Sunshine host and kaiHEN 20261114c or newer. Select H.264 in Settings before streaming; the release notes report an AV1 startup issue.
+repository	https://github.com/davidkalil10/super-moonlight-nx2
+file	13822737	732efef01dae852adfffe2dfee9f027deaa38f2a3167501b1ca53654aef98328	launcher.nro
+github	https://github.com/davidkalil10/super-moonlight-nx2/releases/download/v1.0.0/super-moonlight-nx2.nro
 app	sw2nes	nro	2.18.2	SW2NES	Rodpad	Emulators	Play your local NES and Famicom games on Switch 2. Includes save states and on-screen playback settings.
 repository	https://github.com/Rodpad/SW2NES
 file	44150862	aa8b23f63d2b52524412ff37845005eb2fcfda7c67e528798c3685e584a9d429	launcher.nro

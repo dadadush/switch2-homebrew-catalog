@@ -45,10 +45,10 @@ app	dolphin	nro	1.2.7	Dolphin	NaGaa95 / Dolphin team	Emulators	GameCube and Wii 
 repository	https://github.com/NaGaa95/dolphin-nx
 file	94088712	afc8ae776bc36b80e849788ca559722de9eafaae0f95e94bc092e524b2b2c76c	launcher.nro
 github	https://github.com/NaGaa95/dolphin-nx/releases/download/1.2.7/dolphin-nx2.nro
-app	vita3k-nx2	nro	1.5.3	Vita3K-nx2	NaGaa95 / Vita3K contributors	Emulators	PlayStation Vita emulator for Switch 2 with Vulkan and GameShare. Use full application memory and supply your own firmware, fonts, games and licenses.
+app	vita3k-nx2	nro	1.5.4	Vita3K-nx2	NaGaa95 / Vita3K contributors	Emulators	PlayStation Vita emulator for Switch 2 with Vulkan and GameShare. Use full application memory and supply your own firmware, fonts, games and licenses.
 repository	https://github.com/NaGaa95/Vita3K-nx
-file	91386416	7169510ca271b06b6497db041cfa4f5988fce4078a2571f49f186970f8d9ebea	launcher.nro
-github	https://github.com/NaGaa95/Vita3K-nx/releases/download/1.5.3/Vita3K-NX2.nro
+file	91415088	08acca8e959728266da9f7d9b12a412c10dcdb90bec5f3955c898f9d5aada789	launcher.nro
+github	https://github.com/NaGaa95/Vita3K-nx/releases/download/1.5.4/Vita3K-NX2.nro
 app	gmca	nro-zip	1.5.0	GMCA	thcolin	Media	Gamepad Media Center Aggregator. Browse and play media with a controller. The Switch 2 build is in beta.
 repository	https://github.com/thcolin/gamepad-media-center-aggregator
 file	49144265	0dc61b231450aab1093b5f62f0f35cc32e772ba7ff369083175664f6d194893c	launcher.nro
@@ -58,10 +58,10 @@ app	chromium-nx	nro	0.2.0	Chromium NX (Switch 2)	shodowlo	Tools	Chromium browser
 repository	https://github.com/shodowlo/chromium-nx
 file	39704030	68652106987d72abd3423b43fff5e4d5f1499ff167e8197c178559e49f0aeab2	launcher.nro
 github	https://github.com/shodowlo/chromium-nx/releases/download/v0.2.0/chromium-nx2.nro
-app	yataidon	nro-zip	2027.01.02.021303	YataiDON	Yonokid	Games	Taiko-style rhythm game and TJA chart player. Supply your own songs and charts.
+app	yataidon	nro-zip	2027.01.02.194942	YataiDON	Yonokid	Games	Taiko-style rhythm game and TJA chart player. Supply your own songs and charts.
 repository	https://github.com/Yonokid/YataiDON
-file	44951246	1b1ccb5f864502afbac924b76f6446c032ab3e9312667cfeecc5b425b61fd925	launcher.nro
-zip	25940103	eb820b6c9bf078a8b53d71d7f8db00fa4bff88d474ef8b2bbcf89fcd1ba4d3aa	switch/YataiDON/YataiDON.nro
+file	45483726	5305a25d0de9351d34a094cec452527f74f8f3b2132c27ca5ff39506990e74c5	launcher.nro
+zip	26172309	425ff077b75aab166bd4f6a5827f2c3e95eb6ab480ebeaf5a2fc674801643d95	switch/YataiDON/YataiDON.nro
 github	https://github.com/Yonokid/YataiDON/releases/download/latest/YataiDON-Switch2.zip
 app	n-launcher	nro	0.0.53	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
 repository	https://github.com/davidkalil10/n-launcher
@@ -112,14 +112,14 @@ repository	https://github.com/cainan-c/reset-launch-version
 file	1904323	e7daac825161b6a17fe1b4d1a489e7a1580a239051db2658ee84ba931aae62f3	launcher.nro
 zip	961135	da6a82226f22375a7589b5d356f81a03d2d0d1c58926c4b87bb9e62974cecdf6	switch/reset-launch-version.nro
 github	https://github.com/cainan-c/reset-launch-version/releases/download/latest/dist.zip
-app	super-moonlight-nx2	nro	1.0.0	Super Moonlight NX2	davidkalil10 / Azkali	Media	Stream PC games from Sunshine over LAN or the built-in Tailscale tunnel. Requires a Sunshine host and kaiHEN 20261114c or newer. Select H.264 in Settings before streaming; the release notes report an AV1 startup issue.
-repository	https://github.com/davidkalil10/super-moonlight-nx2
-file	13822737	732efef01dae852adfffe2dfee9f027deaa38f2a3167501b1ca53654aef98328	launcher.nro
-github	https://github.com/davidkalil10/super-moonlight-nx2/releases/download/v1.0.0/super-moonlight-nx2.nro
 app	akira	nro	1.2.0	Akira	Chiaki-ng contributors	Media	Stream from your own PlayStation over Remote Play.
 repository	https://github.com/chiaki-ng/akira-ounce
 file	23319636	2208e5e2f2fa12611c0c55e700a7c5078ecda5ace317d1046cf8082b0e0381c0	launcher.nro
 github	https://github.com/chiaki-ng/akira-ounce/releases/download/v1.2.0/akira.nro
+app	super-moonlight-nx2	nro	1.0.0	Super Moonlight NX2	davidkalil10 / Azkali	Media	Stream PC games from Sunshine over LAN or the built-in Tailscale tunnel. Requires a Sunshine host and kaiHEN 20261114c or newer. Select H.264 in Settings before streaming; the release notes report an AV1 startup issue.
+repository	https://github.com/davidkalil10/super-moonlight-nx2
+file	13822737	732efef01dae852adfffe2dfee9f027deaa38f2a3167501b1ca53654aef98328	launcher.nro
+github	https://github.com/davidkalil10/super-moonlight-nx2/releases/download/v1.0.0/super-moonlight-nx2.nro
 app	sw2nes	nro	2.18.2	SW2NES	Rodpad	Emulators	Play your local NES and Famicom games on Switch 2. Includes save states and on-screen playback settings.
 repository	https://github.com/Rodpad/SW2NES
 file	44150862	aa8b23f63d2b52524412ff37845005eb2fcfda7c67e528798c3685e584a9d429	launcher.nro
